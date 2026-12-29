@@ -117,6 +117,16 @@ def verify_records():
           tuple(matrix[k] for k in ("greedy_contract_greedy_witness", "greedy_contract_all_witnesses",
                                     "compiled_contract_greedy_witness", "compiled_contract_all_witnesses")),
           (158, 160, 154, 170))
+    followup = "nameguard-boundary-repair/results/"
+    panels = read(followup+"public/summary.json")["counts"]
+    panels.update(read(followup+"cv/summary.json")["counts"])
+    for key, counts in {"original":(170,192,436,5952), "challenge":(158,192,638,5952),
+                        "credential":(192,192,0,5952), "cv":(353,595,714,18445)}.items():
+        check(key,tuple(panels[key][k] for k in ("legacy_full","requests","legacy_mixed_full","stages")),counts)
+    check("Repaired CV accuracy",tuple(panels["cv"][k] for k in ("native_correct","protected_correct",
+        "native_choice_changes","source_collisions","source_review_requests")),(452,420,27,31,27))
+    check("Repeated-name generation steps",sum(r["exact_vocab_steps"] for stage in ("generation","question")
+          for r in read(followup+stage+"/records.json")["rows"]),2368)
     print("Manuscript result counts match the published study records.")
 
 
@@ -125,9 +135,9 @@ def verify_build(directory):
     log = (directory / "manuscript.log").read_text(encoding="utf-8")
     if re.search(r"(?:Overfull|(?:LaTeX|Package \S+) Warning:)", log):
         raise ValueError("Inspect layout, citation or navigation warnings in manuscript.log")
-    for kind, count in (("fig:", 5), ("tab:", 5), ("prop:", 1)):
+    for kind, count in (("fig:", 6), ("tab:", 6), ("prop:", 2)):
         check(kind, aux.count(r"\newlabel{" + kind), count)
-    check("Bibliography entries", aux.count(r"\bibcite{"), 53)
+    check("Bibliography entries", aux.count(r"\bibcite{"), 55)
     from pypdf import PdfReader
 
     pdf = PdfReader(directory / "manuscript.pdf")
@@ -135,7 +145,7 @@ def verify_build(directory):
     flat = " ".join(text.split())
     for term in ("Abstract", "Table of Contents", "List of Figures", "List of Tables",
                  "Abbreviations and notation", "Vocabulary", "References",
-                 "1,488", "3,720", "55 of 320", "40.0%", "Protected-trace equality"):
+                 "1,488", "3,720", "36,301", "2,368", "55 of 320", "40.0%", "Protected-trace equality"):
         if term not in flat:
             raise ValueError(f"Published manuscript is missing {term!r}")
     if "??" in text or "Hannah Liu" in text:

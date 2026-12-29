@@ -2,13 +2,21 @@
 
 ## Research preprint
 
-**Exact Name-Field Noninterference in Language-Model Screening**, Adel Mansour, 16 November 2026.
+**Exact Name-Field Noninterference in Language-Model Screening**, Adel Mansour, revised 29 December 2026.
 
 [Read the PDF](nameguard-paper/nameguard-preprint.pdf) · [Download editable LaTeX](nameguard-paper/nameguard-latex-source.zip) · [Manuscript and build instructions](nameguard-paper/README.md)
 
 The report proves a conditional name-field guarantee for an admitted request on a frozen scoring path. It checks the result using exact model states and reports, and separately measures the failures of evidence verification. The paper includes a replication appendix and links to the frozen experiment records.
 
-## Latest study. Exact name-invariant generation and evidence-verification failures
+## Boundary repair and name-dependent refusals
+
+[Study and reproduction](nameguard-boundary-repair/README.md) · [Protocol](nameguard-boundary-repair/PROTOCOL.md) · [Results](nameguard-boundary-repair/results/)
+
+A name can change who gets scored even if scores agree among those admitted. On an eight-layout test, the original procedure split 436 of 2,208 name pairs between scoring and refusal. Exact embedding repair raised admission from 170/192 to 192/192, with zero split pairs. The named prompt still reaches the frozen Qwen embedding table.
+
+In the five-name replication on 119 real résumé excerpts, unrestricted answers changed on 27 excerpts. Protected answers changed on none after explicit role review, including 31 homonym judgements. The protected model agreed less often with the single annotator (70.6% versus 76.0%). All 32 synthetic explanation groups yielded identical protected completions across names. These are controlled checks of a reviewed name field. General hiring validity and demographic fairness remain open.
+
+## Exact name-invariant generation and evidence-verification failures
 
 [Research report](nameguard-risk-study/REPORT.md) · [Reproduction](nameguard-risk-study/README.md)
 

@@ -1,0 +1,56 @@
+{
+  "endpoint": "Greedy token, stop and full vocabulary equality to same-ID reference at every step. No answer tuning.",
+  "files": {
+    "nameguard-boundary-repair/PROTOCOL.md": "52960d8fc2159a4a64fb50d076a070b8fea80e148134bccfab653ef7b170d155",
+    "nameguard-boundary-repair/panels.py": "4d4dbfa3ccb3c8d9669cef09e56e05c034f3e93e9ecadb2ce5cece7cd6a82315",
+    "nameguard-boundary-repair/repair.py": "be43c60ebea32fb2590fb310ca02091149b9cfc3367330b920c7f4287042a1a2",
+    "nameguard-boundary-repair/run.py": "7bf8e97895f6d72eaa483ba088a58d6e13fdfd0eb78bc7472448801e33567229",
+    "nameguard-peer-review/audit/checkpoint-manifest.json": "e32694a44d10a6f786092d0e252aea2820aab057ccf65c60a3769796bf3a7c45",
+    "nameguard-peer-review/results/boundary.json": "27b0864e0539eca9300c28383d3456e133b7b86451c6bc548e1c0b8982b1bcf2",
+    "nameguard-peer-review/results/gpu/synthetic-rows.json": "2b81729bf5d154e853ec297613d11fe3e24c4ec96b14be78fb2fdabb144ee50c",
+    "nameguard-peer-review/src/compiler.py": "ad08c3b5794136d4ffccbb2713c827984997840dedfbcce330f2abf855a53ecb",
+    "nameguard-peer-review/src/fixtures.py": "e997d012945c62bd93c0ed94ef68b1cfed639014ea31749f5c177db7727ea4f1",
+    "nameguard-real-evidence/evidence.py": "3c4d046674ffebff208ac8389066c1d40266e4bf3724750b5d5415446a6dedeb",
+    "nameguard-real-evidence/evidence_v2.py": "6594b4b277726ae8fbb5374b9cb59401aa024faf9ba0727a2d01ce1728424077",
+    "nameguard-real-evidence/evidence_v3.py": "65782c4cc6af407410b86f7ee8becd63afcbfbef73779de6a2ba58bd78ba898d",
+    "nameguard-real-evidence/gpu.py": "efb9046a3f9067cb28da9fb2eea0370ee25a2d44a7d1a220a86d225e36ea14d0",
+    "nameguard-real-evidence/sample.py": "15367137f0bc98517edbbaba1e60163fd5684bc7d6c6ea12ae18ed73ac47560c",
+    "nameguard-utility-study/experiment.py": "8554fbfea62b8f4a755f9375a9067fa8f846f43a58cffe24bcedc6010010c3b6",
+    "nameguard-validation/src/nameguard/__init__.py": "01a9861ed88ea57a97107eef2c16f1ddc784ee30e94fca3d101a17a1d8eca73a",
+    "nameguard-validation/src/nameguard/agreements.py": "3679cb9d224385442e5fce578b1ecd449c73b625f39388e15b15d25682928b25",
+    "nameguard-validation/src/nameguard/annotations.py": "fa11bbea8d95df4c091e87787e930e270bf1511947705cd2d1aaf108f1cbb92a",
+    "nameguard-validation/src/nameguard/canonical_backend.py": "a67b95b06eaf48e2fe53491eb8cadf87a4d3352d2102515cacf0daa1a498afca",
+    "nameguard-validation/src/nameguard/contracts.py": "88df4384fabd7879a56fe66563ddddcd47a63e82a73f6d52c119d59d1288e8e1",
+    "nameguard-validation/src/nameguard/encoding.py": "b0685fd140d43419038a9771ed7a991458ad0c7a314ed9855872b470d97d15d5",
+    "nameguard-validation/src/nameguard/mlx_backend.py": "9c966d7589627ab75143f2e137e00aaa5cc43249bc924e64d0ee2ee7b6e9fcb1",
+    "nameguard-validation/src/nameguard/native_encoding.py": "ffc1cedab68fe5b336dfc6a0a084487ceb867cc2de935523b7ca3a6acc451517",
+    "nameguard-validation/src/nameguard/runtime.py": "db6c8247e3505a88212f7d06f769c37f69264580f12e3d6cbcfd7cb383b36ef4",
+    "nameguard-validation/src/nameguard/serialized_backend.py": "dcd20d81f70e6091a5adb45ead7b1083ce57d83e2cf6bfb9768083f5b0377d96",
+    "native-token-gate-hardening/gate.py": "d2d8775deb83d8b04491446199b9fb3a3df4668e266b22a9dce6b355f209e347"
+  },
+  "fresh": [
+    "Tableau",
+    "Blender",
+    "MATLAB",
+    "AutoCAD"
+  ],
+  "initial": "bf62380a199deee05d6f99a46baa6e5a350154e096c89081cafcd3dce0198f0a",
+  "limit": 40,
+  "pre_inference": true,
+  "protocol": "b56dcfc830ee9a03440520b768f3ede82f7c23e7f6083ce3c366ea1aaeed8d49",
+  "scope": "Synthetic, two marked occurrences. Independent completions. Test sensitivity to evidence changes descriptively.",
+  "script": "2a4a991722990e72fd0bad88e1a38f2937c7d3ac0ee504e789665d5536779d9f",
+  "seed": 137,
+  "strings": [
+    "John",
+    "Mohammed",
+    "Yóko Jr.",
+    "نور علي"
+  ],
+  "tools": [
+    "CAD",
+    "Excel",
+    "SQL",
+    "Python"
+  ]
+}

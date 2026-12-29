@@ -1,0 +1,40 @@
+{
+  "checkpoint_files_unchanged": true,
+  "counts": {
+    "cv": {
+      "active_tokens": 124410,
+      "any_lexical_collision": 123,
+      "archived_matches": 595,
+      "earlier_native_correct": 355,
+      "equal_groups": 119,
+      "extra_lookups": 0,
+      "legacy_full": 353,
+      "legacy_full_A": 0,
+      "legacy_full_John": 119,
+      "legacy_full_May": 115,
+      "legacy_full_Mohammed": 119,
+      "legacy_full_Wang.": 0,
+      "legacy_mixed_full": 714,
+      "legacy_mixed_structure": 476,
+      "legacy_structure": 476,
+      "native_choice_changes": 27,
+      "native_correct": 452,
+      "native_correct_A": 91,
+      "native_correct_John": 91,
+      "native_correct_May": 89,
+      "native_correct_Mohammed": 90,
+      "native_correct_Wang.": 91,
+      "native_score_changes": 119,
+      "native_tokens": 125243,
+      "no_extra": 595,
+      "pairs": 1190,
+      "protected_correct": 420,
+      "requests": 595,
+      "source_collisions": 31,
+      "source_review_requests": 27,
+      "stages": 18445
+    }
+  },
+  "elapsed_seconds": 352.51,
+  "parameters": "c6c622310d66489a5a9de5f438c23063bf784b3031f2e8af64bfd60da0394b40"
+}

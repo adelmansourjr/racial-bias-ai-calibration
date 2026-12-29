@@ -1,0 +1,27 @@
+\section{When the name changes admission}
+\label{sec:repair}
+\subsection{A refusal is an observable outcome}
+
+Suppose that two otherwise identical applications produce the same score whenever the system processes both. An applicant can still be disadvantaged if a change of name sends only one application to manual review. Let \(a\) of \(m\) variants pass the admission checks. When all accepted variants share one response and every refusal returns the same distinct symbol, the fraction of pairs with different responses is
+\[
+   D=\frac{a(m-a)}{\binom{m}{2}},\qquad m\geq 2.
+\]
+Each discordant pair has one accepted and one refused member, which proves the count. A service that refuses everyone also has \(D=0\). We therefore report both admission and discordance. In the original panel, the compiler accepted 170 inputs and split 436 of 2,208 pairs (19.7\%) across the admission boundary. Seven of eight layouts had at least one split. Pairs share names and layouts, so the denominator describes this panel alone.
+
+\subsection{Repairing the evidence rows}
+
+An ordinary name can share a token with the preceding punctuation (Figure~\ref{fig:repair}). In a follow-up we fixed the exact public text runs and the retained tuple from a fitting witness. The new service authenticates each variant and checks both the ordered public strings and their token IDs against that anchor. It binds the check to the same immutable routing plan that drives inference. A genuine change to the evidence requires another approved anchor.
+
+\input{fig-repair.tex}
+
+Let \(e\) be the concatenation of independently tokenised public runs. We evaluate the entire original embedding lookup. Let \(S\) contain the IDs of native rows whose character offsets fall wholly inside one public run. To avoid ambiguity at combining characters, we set \(S=\varnothing\) if the full string is outside Unicode normalisation form C. The submitted text is unchanged. We look up one extra embedding for each distinct missing ID and gather rows in the exact order of \(e\).
+
+\begin{proposition}[Minimum additional lookups under ID copying]
+\label{prop:repair}
+Given eligible rows with ID set \(S\), with free reuse and only exact copies of the requested token ID allowed, the minimum number of additional embedding rows required is \(\lvert\operatorname{set}(e)\setminus S\rvert\).
+\end{proposition}
+\begin{proof}
+Each distinct missing ID must be supplied at least once. Looking up each once and copying its row to every required position attains that bound. The gathered IDs equal \(e\) by construction, so row-wise embeddings give \(H_0=\E(e)\). Proposition~\ref{prop:noninterference} applies from this point onwards.
+\end{proof}
+
+This removes the need for Eq.~\ref{eq:factor} in the follow-up. The optimum concerns additional rows under this reuse rule. It places no bound on elapsed time. No new token is inserted in the named prompt or the transformer sequence. A public-only reference supplied \(e\) directly still computes the same function.

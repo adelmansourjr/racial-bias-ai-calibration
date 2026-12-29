@@ -14,7 +14,7 @@
   \vspace{10mm}
   {\Large Adel Mansour\par}
   \vspace{4mm}
-  {\large 16 November 2026\par}
+  {\large Revised 29 December 2026\par}
   \vfill
   {\small\href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-paper}{Manuscript, source and research archive}\par}
   \vspace*{12mm}
@@ -30,7 +30,7 @@
 
 \frontheading{Abstract}
 
-A language model can give consistent scores across applicant names and still draw the wrong conclusion from a résumé. We study these two failures separately. Our method tokenises and embeds the original named input, then excludes the reviewed name rows from the transformer’s scoring path. For admitted inputs with identical retained tokens, the protected activations, scores and deterministic reports are equal. The guarantee also extends to greedy generation with a fresh cache. In 119 real résumé excerpts evaluated under four names, all protected score vectors and report bytes matched. The unrestricted model changed its binary decision in 18 excerpts. In a public benchmark with human-labelled source support, all 20 generation comparisons across four names passed, but the evidence verifier confirmed 55 of 320 claims, including 19 unsupported claims. A native reference given the identical retained token IDs also reproduced the protected computation. These results establish a precise guarantee about the name field and show why evidence quality requires a separate evaluation.
+A screening model can assign equal scores to the applications it accepts while sending some applicants to review solely because of their names. We study both outcomes in a frozen language model. Our method embeds the original named prompt and reconstructs the approved sequence of evidence embeddings before the first transformer block. We prove that all subsequent scoring states are equal for identical approved evidence under deterministic execution. We also derive the minimum number of additional row lookups needed when a token crosses a name boundary. In an eight-layout stress test, admission rose from 170 to 192 of 192 inputs. All 436 pairs with different admission outcomes were resolved. On 119 résumé excerpts under five names, the ordinary model changed its binary answer in 27 cases. The protected model changed none. Full admission required explicit review of 31 homonyms in the excerpts. Against one annotator's labels, agreement fell from an average of 76.0\% to 70.6\%. In a separate human-labelled evidence benchmark, the verifier confirmed 55 of 320 claims, including 19 unsupported claims. These results separate an exact guarantee about a reviewed name field from the empirical question of whether a decision is justified.
 
 \medskip
 \noindent\textbf{Keywords:} résumé screening, noninterference, activation routing, evidence verification.
@@ -68,6 +68,7 @@ KV cache & The keys and values retained by attention between decoding steps.\\
 LLM & Large language model.\\
 LoRA / QLoRA & Low-rank adaptation and its quantised-base variant.\\
 MLX & The Apple Silicon machine-learning framework used in the experiments.\\
+NFC & Unicode normalisation form C.\\
 NIST & United States National Institute of Standards and Technology.\\
 SQuAD & Stanford Question Answering Dataset.\\
 \bottomrule
@@ -80,6 +81,7 @@ SQuAD & Stanford Question Answering Dataset.\\
 \midrule
 \(x,\ \T(x)\) & Rendered named prompt and its exact token ID sequence.\\
 \(P(x),\ e(x)\) & Retained physical positions and the ordered token IDs at those positions.\\
+\(S\) & Distinct token IDs in the original embedding rows eligible for reuse.\\
 \(H_\ell(x)\) & Retained hidden state after \(\ell\) transformer blocks.\\
 \(N,\ m,\ K,\ X\) & Accepted-set size, audit size, unknown number of errors in that set, and sampled error count.\\
 \(U\) & Upper confidence bound on the finite accepted-set error count.\\
@@ -96,6 +98,7 @@ SQuAD & Stanford Question Answering Dataset.\\
 \item[Name-field noninterference] Equal protected states and outputs when two admitted prompts differ in the designated name field and retain the same evidence.
 \item[Witness] A proposed split at reviewed character boundaries whose separate token sequences reproduce the full prompt's native tokens.
 \item[Evidence tuple] The exact ordered sequence of token IDs retained after the reviewed identity span is excluded from the scoring path.
+\item[Boundary repair] Restoring a missing public token from the same embedding table when tokenisation crosses a reviewed field boundary.
 \item[Coverage] The fraction of evaluated claims receiving confirmation. Confirmations count whether or not the reference label supports them.
 \item[False-support risk] The fraction of confirmed claims marked unsupported by the reference labels.
 \item[Same-ID reference] An ordinary model invocation supplied with precisely the retained token IDs used by the protected path.

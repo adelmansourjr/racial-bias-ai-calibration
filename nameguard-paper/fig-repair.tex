@@ -1,0 +1,31 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize\sffamily,>=Latex,
+  cell/.style={minimum height=.62cm,minimum width=1.2cm,rounded corners=1.5pt,draw=ink!38,fill=bluegray},
+  drop/.style={cell,draw=rose!60,fill=rose!6,text=rose},
+  ok/.style={cell,fill=soft,draw=teal!75,text=teal!85!black},
+  lbl/.style={anchor=east,align=right,text=charcoal},
+  line/.style={->,line width=.65pt,draw=teal!85!black}]
+\node[lbl] at (-.85,2.38) {Named input};
+\node[cell] (name) at (0,2.38) {name};
+\node[drop] (mixed) at (1.46,2.38) {\texttt{=A}};
+\node[drop,minimum width=3.55cm] at (4.05,2.38) {\texttt{ya\,|\,an\,|\,Q\,|\,ures\,|\,hi}};
+\node[cell] (semi) at (6.74,2.38) {\texttt{;}};
+\node[cell,minimum width=1.72cm] (ev) at (8.48,2.38) {Evidence};
+\node[rose,align=center] at (3.45,1.68) {Mixed and private rows excluded};
+\node[lbl] at (-.85,.06) {Scoring input};
+\node[ok] (pa) at (0,.06) {name};
+\node[ok] (pb) at (1.46,.06) {\texttt{=}};
+\node[ok] (pc) at (6.74,.06) {\texttt{;}};
+\node[ok,minimum width=1.72cm] (pd) at (8.48,.06) {Evidence};
+\node[ok,minimum width=3.18cm] (row) at (3.93,.93) {Look up token 28};
+\draw[line] (row.west) -| (pb.north);
+\draw[line] (name) -- (pa);
+\draw[line] (semi) -- (pc);
+\draw[line] (ev) -- (pd);
+\draw[teal!75,densely dotted,thick] (pb.east) -- (pc.west);
+\node[fill=white,text=teal!90!black] at (4.1,.06) {adjacent positions};
+\end{tikzpicture}
+\caption[Repairing a token that spans a name boundary]{A real boundary in the synthetic string \texttt{name=Ayaan Qureshi; Evidence}. Qwen assigns \texttt{=A} one ID (46623). The protected path restores the equals sign with one lookup. Vertical bars indicate token boundaries. Surrounding text and leading spaces in token labels are omitted.}
+\label{fig:repair}
+\end{figure}

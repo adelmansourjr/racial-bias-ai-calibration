@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "attached": {
+      "different_evidence_rejected": 1024,
+      "exact": 1024,
+      "extra_rows": 4526
+    },
+    "blank_lines": {
+      "different_evidence_rejected": 1024,
+      "exact": 1024,
+      "extra_rows": 3951
+    },
+    "equals": {
+      "different_evidence_rejected": 1024,
+      "exact": 1024,
+      "extra_rows": 3891
+    },
+    "newline": {
+      "different_evidence_rejected": 1024,
+      "exact": 1024,
+      "extra_rows": 3615
+    },
+    "parentheses": {
+      "different_evidence_rejected": 1024,
+      "exact": 1024,
+      "extra_rows": 3853
+    },
+    "space": {
+      "different_evidence_rejected": 1024,
+      "exact": 1024,
+      "extra_rows": 3456
+    },
+    "tabs": {
+      "different_evidence_rejected": 1024,
+      "exact": 1024,
+      "extra_rows": 3584
+    },
+    "wide_space": {
+      "different_evidence_rejected": 1024,
+      "exact": 1024,
+      "extra_rows": 3767
+    }
+  },
+  "scope": "Tokenizer and dual test credentials only. No model calls.",
+  "seed": 21173,
+  "source": "e9f75a44894f9cace331995bd1d4ae7732f0fdaec8c616aaf73a98931a96979e"
+}
