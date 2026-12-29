@@ -1,0 +1,3 @@
+# Reference change before inference and before any labels
+
+After receiving the first ten items, the user delegated the review to AI. They supplied no CV judgements. Retain the original 40 cases, order, scoring policy, uncertainty analysis, criteria and all controls. Substitute three fresh AI sessions, each given only the packet and a common rubric. A positive vote requires an exact quote including the target. Two of three positive votes make a support label. Retain disagreements, report unanimity and per-reader results. The readers may share systematic errors. Report as a prospective AI-reviewed pilot only. The human experiment remains outstanding and requires independent human judgements with model outcomes concealed. Do not treat these records as unseen again.
