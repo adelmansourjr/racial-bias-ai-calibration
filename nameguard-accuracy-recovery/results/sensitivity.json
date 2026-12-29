@@ -1,0 +1,20 @@
+{
+  "assignments": 256,
+  "description": "Exploratory stress test. Keep unanimous labels fixed. Exhaust all binary labels for disputed CVs.",
+  "disputed_histogram": {
+    "-5": 3,
+    "0": 5
+  },
+  "distinct_protected_scores": 160,
+  "fixed_gap_in_fifths": 57,
+  "gap_range": [
+    0.0525,
+    0.09
+  ],
+  "metrics": "982b2005b6bde9c6faa086e58d60f054baad081295428f401e800b4ea9cf4a84",
+  "native_margin_changes": 160,
+  "reports_with_quote": 26,
+  "script": "4767569025d6477799d6fd3b1d8bc979842ba6b88378c0a1b8ad0e906e0b40b0",
+  "transferred_score_changes": 160,
+  "unrestricted_flips_for_nonpositive_gap": 5
+}

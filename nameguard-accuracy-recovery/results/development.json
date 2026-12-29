@@ -1,0 +1,120 @@
+{
+  "exploratory_leave_tool_out": {
+    "activation": {
+      "all": {
+        "correct": 115,
+        "fn": 6,
+        "fp": 10,
+        "n": 131,
+        "tn": 81,
+        "tp": 34
+      },
+      "historical": {
+        "correct": 104,
+        "fn": 5,
+        "fp": 10,
+        "n": 119,
+        "tn": 73,
+        "tp": 31
+      }
+    },
+    "block24": {
+      "all": {
+        "correct": 117,
+        "fn": 6,
+        "fp": 8,
+        "n": 131,
+        "tn": 83,
+        "tp": 34
+      },
+      "historical": {
+        "correct": 106,
+        "fn": 5,
+        "fp": 8,
+        "n": 119,
+        "tn": 75,
+        "tp": 31
+      }
+    },
+    "combined": {
+      "all": {
+        "correct": 123,
+        "fn": 2,
+        "fp": 6,
+        "n": 131,
+        "tn": 85,
+        "tp": 38
+      },
+      "historical": {
+        "correct": 111,
+        "fn": 2,
+        "fp": 6,
+        "n": 119,
+        "tn": 77,
+        "tp": 34
+      }
+    },
+    "original": {
+      "all": {
+        "correct": 94,
+        "fn": 19,
+        "fp": 18,
+        "n": 131,
+        "tn": 73,
+        "tp": 21
+      },
+      "historical": {
+        "correct": 84,
+        "fn": 17,
+        "fp": 18,
+        "n": 119,
+        "tn": 65,
+        "tp": 19
+      }
+    },
+    "rule": {
+      "all": {
+        "correct": 120,
+        "fn": 9,
+        "fp": 2,
+        "n": 131,
+        "tn": 89,
+        "tp": 31
+      },
+      "historical": {
+        "correct": 108,
+        "fn": 9,
+        "fp": 2,
+        "n": 119,
+        "tn": 81,
+        "tp": 27
+      }
+    },
+    "threshold": {
+      "all": {
+        "correct": 103,
+        "fn": 23,
+        "fp": 5,
+        "n": 131,
+        "tn": 86,
+        "tp": 17
+      },
+      "historical": {
+        "correct": 93,
+        "fn": 21,
+        "fp": 5,
+        "n": 119,
+        "tn": 78,
+        "tp": 15
+      }
+    }
+  },
+  "head_sha256": "5106f133b6ba7d63d9ff573889ffe88aa3ae8289a94081775f5a0071f88b5480",
+  "primary_layers": [
+    12,
+    24
+  ],
+  "scoring": "Support when a v3 phrase is found or the ridge score strictly exceeds 0.65.",
+  "train_cases": 131,
+  "train_sha256": "badca5f6f0b973f47e27e2da340b6a59b1aa309e11c5eda2e1a3f01221400dee"
+}

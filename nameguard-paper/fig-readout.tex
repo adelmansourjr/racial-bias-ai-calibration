@@ -1,0 +1,49 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize\sffamily]
+\fill[soft] (-4.5,3.18) rectangle (10.3,3.82);
+\node[anchor=west,text=charcoal] at (-4.43,4.14) {Paired comparison};
+\node[anchor=east,text=charcoal] at (10.23,4.14) {Difference [95\% interval]};
+\draw[ink!16] (0.0,.34) -- (0.0,3.8);
+\node[below] at (0.0,.31) {$ -10 $};
+\draw[ink!16] (1.0083,.34) -- (1.0083,3.8);
+\node[below] at (1.0083,.31) {$ -5 $};
+\draw[ink!65] (2.0167,.34) -- (2.0167,3.8);
+\node[below] at (2.0167,.31) {$ 0 $};
+\draw[ink!16] (3.025,.34) -- (3.025,3.8);
+\node[below] at (3.025,.31) {$ 5 $};
+\draw[ink!16] (4.0333,.34) -- (4.0333,3.8);
+\node[below] at (4.0333,.31) {$ 10 $};
+\draw[ink!16] (5.0417,.34) -- (5.0417,3.8);
+\node[below] at (5.0417,.31) {$ 15 $};
+\draw[ink!16] (6.05,.34) -- (6.05,3.8);
+\node[below] at (6.05,.31) {$ 20 $};
+\node[anchor=west,text=teal] at (-4.43,3.5) {Hybrid vs native A/B};
+\draw[teal,line width=1pt] (1.7142,3.5) -- (4.4115,3.5);
+\fill[teal] (3.0754,3.5) circle (2.25pt);
+\node[anchor=east,text=teal] at (10.23,3.5) {$ 5.3\ [-1.5,\,11.9] $};
+\node[anchor=west,text=charcoal] at (-4.43,2.92) {Hybrid vs protected A/B};
+\draw[charcoal,line width=1pt] (2.1427,2.92) -- (5.1677,2.92);
+\fill[charcoal] (3.6552,2.92) circle (2.25pt);
+\node[anchor=east,text=charcoal] at (10.23,2.92) {$ 8.1\ [0.6,\,15.6] $};
+\node[anchor=west,text=charcoal] at (-4.43,2.34) {Hybrid vs phrase rule};
+\draw[charcoal,line width=1pt] (2.1427,2.34) -- (3.9073,2.34);
+\fill[charcoal] (3.025,2.34) circle (2.25pt);
+\node[anchor=east,text=charcoal] at (10.23,2.34) {$ 5.0\ [0.6,\,9.4] $};
+\node[anchor=west,text=charcoal] at (-4.43,1.76) {Hybrid vs named hybrid};
+\draw[charcoal,line width=1pt] (1.9662,1.76) -- (2.1931,1.76);
+\fill[charcoal] (2.0671,1.76) circle (2.25pt);
+\node[anchor=east,text=charcoal] at (10.23,1.76) {$ 0.3\ [-0.3,\,0.9] $};
+\node[anchor=west,text=charcoal] at (-4.43,1.18) {Head alone vs native A/B};
+\draw[charcoal,line width=1pt] (2.7477,1.18) -- (5.1425,1.18);
+\fill[charcoal] (3.9577,1.18) circle (2.25pt);
+\node[anchor=east,text=charcoal] at (10.23,1.18) {$ 9.6\ [3.6,\,15.5] $};
+\node[anchor=west,text=charcoal] at (-4.43,0.6) {Protected vs native A/B};
+\draw[charcoal,line width=1pt] (0.6302,0.6) -- (2.1931,0.6);
+\fill[charcoal] (1.4369,0.6) circle (2.25pt);
+\node[anchor=east,text=charcoal] at (10.23,0.6) {$ -2.9\ [-6.9,\,0.9] $};
+\node[text=charcoal] at (3.025,-.46) {Accuracy difference (percentage points)};
+\end{tikzpicture}
+\caption[Paired accuracy differences across scoring paths]{Each dot gives the first method minus the second on the same 160 excerpts. Positive values favour the first. The shaded row is the primary contrast. Other intervals are descriptive, without adjustment for multiple comparisons. The named hybrid transfers the same weights and rule to the unrestricted states.}
+\label{fig:readout}
+\end{figure}

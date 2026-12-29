@@ -26,3 +26,13 @@ An invariant replacement cannot preserve every native score if the native scores
   \min_c\max_i |v_i-c|=\frac{\max_i v_i-\min_i v_i}{2}.
 \]
 The first identity follows by expanding around the mean. The second follows by placing \(c\) at the midpoint of the two extremal values. These bounds concern agreement with a baseline that may itself depend on the name. Accuracy against an independent label is a separate question, measured in the synthetic credential and source-support experiments.
+
+\subsection{Two arithmetic checks on the paired comparison}
+
+Let \(d_i\) be five times the difference between the hybrid's correctness and the mean native correctness on CV \(i\). Then \(d_i\) is an integer from \(-5\) to \(5\). For stratum \(h\) let \(n_{hd}\) count records with difference \(d\). The empirical bootstrap mass at \(k/800\) is the coefficient of \(z^k\) in
+\[
+   8^{-160}\prod_{h=1}^{20}\left(\sum_{d=-5}^{5} n_{hd}z^d\right)^8.
+\]
+Each factor accounts for eight draws with replacement. The exponent adds their paired differences. Integer convolution checks the simulated percentiles without sampling noise. It gives the exact empirical resampling distribution, with no claim of exact coverage in a new population.
+
+For a second check let \(D\) contain the eight disputed references. Reversing a binary label reverses the sign of \(d_i\). With \(F=\sum_{i\notin D}d_i\), the smallest and largest possible differences in agreement are \((F\pm\sum_{i\in D}|d_i|)/800\). Each endpoint is attainable by choosing the signs independently. This stress test holds all unanimous labels fixed, including any shared mistakes.

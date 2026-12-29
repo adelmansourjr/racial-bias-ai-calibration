@@ -14,7 +14,7 @@
   \vspace{10mm}
   {\Large Adel Mansour\par}
   \vspace{4mm}
-  {\large Revised 29 December 2026\par}
+  {\large Revised 30 December 2026\par}
   \vfill
   {\small\href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-paper}{Manuscript, source and research archive}\par}
   \vspace*{12mm}
@@ -30,7 +30,7 @@
 
 \frontheading{Abstract}
 
-A screening model can assign equal scores to the applications it accepts while sending some applicants to review solely because of their names. We study both outcomes in a frozen language model. Our method embeds the original named prompt and reconstructs the approved sequence of evidence embeddings before the first transformer block. We prove that all subsequent scoring states are equal for identical approved evidence under deterministic execution. We also derive the minimum number of additional row lookups needed when a token crosses a name boundary. In an eight-layout stress test, admission rose from 170 to 192 of 192 inputs. All 436 pairs with different admission outcomes were resolved. On 119 résumé excerpts under five names, the ordinary model changed its binary answer in 27 cases. The protected model changed none. Full admission required explicit review of 31 homonyms in the excerpts. Against one annotator's labels, agreement fell from an average of 76.0\% to 70.6\%. In a separate human-labelled evidence benchmark, the verifier confirmed 55 of 320 claims, including 19 unsupported claims. These results separate an exact guarantee about a reviewed name field from the empirical question of whether a decision is justified.
+A screening model can give equal scores to the applications it accepts and still refer some applicants for review solely because of their names. We study both outcomes in a frozen language model. The original named prompt reaches the embedding table. Before the first transformer block, the model reconstructs the approved sequence of evidence embeddings. We prove equality of subsequent scoring states under deterministic execution and derive the minimum number of additional lookups needed to repair tokens crossing a name boundary. In an eight-layout stress test, admission rose from 170 to 192 of 192 inputs. On 119 résumé excerpts, name isolation reduced agreement with one AI annotator from 76.0\% to 70.6\%. We used these cases for development and tested a new readout on 160 fresh excerpts labelled by three AI readers. Agreement was 79.1\% for the ordinary model and 84.4\% for the primary combination of a trained readout and a source rule. The paired interval for the difference included zero. The readout alone reached 88.8\% in a secondary comparison. Transferring the same readout to ordinary named states yielded 88.1\%, with decisions varying by name on nine CVs. Protected scores and structured explanations were identical across names on all 160. The guarantee concerns a reviewed name field. The validity of the evidence judgements remains an empirical question.
 
 \medskip
 \noindent\textbf{Keywords:} résumé screening, noninterference, activation routing, evidence verification.
@@ -96,6 +96,7 @@ SQuAD & Stanford Question Answering Dataset.\\
 \item[Admission] A request is admitted when its reviewed spans and native token IDs satisfy the contract and scoring can proceed.
 \item[Activation] An internal numerical state computed while the model processes a prompt.
 \item[Name-field noninterference] Equal protected states and outputs when two admitted prompts differ in the designated name field and retain the same evidence.
+\item[Readout] A function that maps internal states to a score. The study compares the original next-token decision with a linear function learned from labelled excerpts.
 \item[Witness] A proposed split at reviewed character boundaries whose separate token sequences reproduce the full prompt's native tokens.
 \item[Evidence tuple] The exact ordered sequence of token IDs retained after the reviewed identity span is excluded from the scoring path.
 \item[Boundary repair] Restoring a missing public token from the same embedding table when tokenisation crosses a reviewed field boundary.

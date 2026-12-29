@@ -1,0 +1,21 @@
+{
+  "cohort_hash": "101e473bd3bff1d644a33b5017d85598074f4a9e86aebc8a0264d49c212ecd29",
+  "documents": 160,
+  "excluded": 469,
+  "packet_hash": "14a957ef9d6b3eb66442a51aee2d17767ae7c89c50cf5f5efecf9d1f0bf4d559",
+  "per_cell": 8,
+  "script_hash": "1d27a28c09f2483da265fc7c4805b1bef6e43e1d2fa633d427164d58bdd5d834",
+  "source_hash": "816a7cd985a9a41e3ce8d1e83cb7e1beb1e854a89c1cf1fd0d75494faaa0559d",
+  "tools": [
+    "Excel",
+    "SQL",
+    "AutoCAD",
+    "SAP",
+    "QuickBooks",
+    "Photoshop",
+    "Illustrator",
+    "SharePoint",
+    "Oracle",
+    "PowerPoint"
+  ]
+}

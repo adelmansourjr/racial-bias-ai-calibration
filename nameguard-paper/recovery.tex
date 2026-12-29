@@ -1,0 +1,57 @@
+\section{Recovering accuracy with the name field isolated}
+\label{sec:recovery}
+
+The 70.6\% result raises a practical question. Did isolating the name destroy useful information, or could a different decision rule recover it from the protected states? We kept the embedding repair, prompt and model weights fixed. We changed how the system reads evidence from those states, then compared it with the ordinary model on a new set of CVs.
+
+\subsection{A readout trained on historical cases}
+
+We reproduced both protected answer logits on all 119 previous cases. The original rule missed 17 of 36 positive references and supported 18 of 83 review cases. Those errors suggest two separate tests. Moving the answer threshold can trade one kind of error for the other. A new readout can use information beyond the final two logits.
+
+We reassigned these 119 cases and the 12 earlier development cases to training. We examined several layers, pooling methods, penalties and cutoffs, holding out one tool at a time. On the 119 historical cases a margin cutoff of \(0.5\) yielded 93 agreements and the selected hybrid yielded 111. These exploratory counts informed model choice. The source rule had also been developed on earlier cohorts. We therefore evaluated the fixed procedure on separate documents.
+
+Let \(m_\ell=L^{-1}\sum_{j=1}^{L}H_\ell[j,:]\) be the mean over \emph{all} retained prompt positions, including instructions. Each excerpt contributes a row
+\[
+ x=\left[m_{12}/\|m_{12}\|_2,\ m_{24}/\|m_{24}\|_2\right]\in\mathbb R^{3072}.
+\]
+For the centred design \(A=X-\mathbf{1}\bar{x}\) and binary labels \(b=y-\bar{y}\mathbf{1}\), fit ridge regression \citep{hoerl1970} with an unpenalised intercept. The normal equations for \(\|Aw-b\|_2^2+\lambda\|w\|_2^2\) give
+\[
+ \lambda=\frac{\operatorname{tr}(AA^\top)}{131},\quad
+ w=A^\top(AA^\top+\lambda I)^{-1}b,\quad
+ s(x)=\bar{y}+(x-\bar{x})w.
+\]
+Indeed, \((A^\top A+\lambda I)A^\top=A^\top(AA^\top+\lambda I)\). The positive penalty makes the smaller \(131\times131\) solve sufficient. The score \(s\) is a real-valued index of support, with no probability interpretation.
+
+The primary rule returns support if the existing phrase matcher finds a source span with valid offsets or \(s>0.65\). Otherwise it requests review. The report states which condition held and includes a quote only when the matcher found one. Equal protected states give equal \(x\), hence identical \(s\). The same approved tool and excerpt give the same source finding. The result and its structured explanation therefore inherit name-field noninterference. This calculation depends on binding the source rule to the very same document that supplied the states.
+
+\subsection{A fresh paired test}
+
+We excluded 469 previously used or reserved source records. We also checked normalised document prefixes and ten-word overlaps against the excluded documents and previously selected excerpts. We sampled eight CVs per tool with an activity cue near the mention and eight without. The ten tools include four absent as training targets, namely Illustrator, SharePoint, Oracle and PowerPoint. This sampling design tests a deliberately varied set of mentions. It cannot estimate how common such evidence is among applicants.
+
+Three AI readers in separate contexts saw shuffled excerpts and target tools, without model outputs. Positive votes required a verbatim span containing the tool. All 160 cases were retained. Majority vote assigned 43 to support and 117 to review. Readers agreed unanimously on 152 cases. Shared training can produce correlated errors even with high agreement. The local protocol fixed the primary comparison and decision rule before inference. There was no external registration.
+
+For each CV \(i\), we subtracted the fraction of correct native choices across the five names from the hybrid's indicator of agreement. We resampled whole CVs within each of the 20 tool-by-cue strata, preserving all five comparisons together. We report the 2.5th and 97.5th percentiles of 20,000 paired bootstrap estimates of the mean difference \citep{bestgen2022}. These limits reflect sampling variation under the fixed design. They leave systematic reference error and uncertainty in the fitted head unmeasured.
+
+\subsection{Which change improved the answer?}
+
+The named model agreed on 633 of 800 responses. Its count ranged from 123 to 130 of 160 across names. The protected A/B rule agreed on 122 of 160 excerpts. The new hybrid agreed on 135, gaining 5.25 percentage points over native A/B. Its paired 95\% interval ran from \(-1.50\) to \(11.88\) points (Figure~\ref{fig:readout}). The point estimate recovered the deficit on this sample. The interval allows for a modest loss as well as a gain.
+
+\input{table-readout.tex}
+\FloatBarrier
+
+The activation head used alone at \(s>0.5\) performed best among the prespecified secondary comparisons (Table~\ref{tab:readout}). It found 33 of 43 documented uses and referred 109 of 117 review cases. It made eight false confirmations and ten misses. The 9.63-point advantage over native A/B had a paired interval of 3.63 to 15.50 points. In a supplementary check, allocating the two tails of 5\% equally across the six plotted contrasts gave an empirical bootstrap interval of 1.63 to 17.75 points for this difference. The head remains a secondary finding. Choosing the best result on this sample calls for a further test with that choice fixed.
+
+\input{fig-readout.tex}
+
+The hybrid and standalone head differ in two respects. The hybrid adds the phrase rule and raises the head threshold. Switching from the hybrid to the standalone head corrected 12 decisions and introduced five errors. Removing the rule reversed eight confirmations, five of them errors. The lower cutoff added nine confirmations, seven of them supported. On the four new target tools the standalone head agreed on 56 of 64 excerpts, the hybrid on 52 and native A/B on 245 of 320 responses. Performance varied by tool. For SQL the standalone head agreed on only 10 of 16 excerpts, below the native average of 61 in 80.
+
+\textbf{What isolation contributes.} We transferred the same fitted head to ordinary named states, without refitting. Its accuracy was 705 of 800 (88.1\%). Its score changed with the name on all 160 CVs and the decision changed on nine. On the protected states the standalone score and decision changed on none. In a supplementary paired comparison the protected head gained 0.63 points over the transferred head, with a 95\% interval from \(-0.38\) to \(1.75\). The results attribute most of the predictive improvement to the trained readout. The additional benefit of routing was exact stability on the evaluated inputs.
+
+\textbf{Reference sensitivity.} With all unanimous judgements held fixed, the hybrid's advantage over native A/B ranged from 5.25 to 9.00 points across all 256 assignments to the eight disputed labels. Errors shared by all readers would escape this check. For example, five strategically chosen changes among all 160 references could erase the observed hybrid advantage. Appendix~\ref{sec:replication} gives the arithmetic.
+
+\subsection{Scores, reports and generated explanations}
+
+All 840 planned requests passed. This required explicit review of 61 occurrences of an article, abbreviation or month that matched a name in 42 requests. Native A/B decisions varied on 30 of 160 excerpts. Each protected CV produced the same score, decision and freshly computed structured report across all its names. The 160 excerpts had 160 distinct protected scores. Each of the 680 within-CV comparisons included the features used for scoring and the full final vocabulary. On 20 CVs with seven variants we also compared complete states from the embedding boundary through every block. In total, all 4,280 direct array checks matched.
+
+A separate prompt asked for a short explanation given the hybrid decision. Each variant started with an empty cache. All 2,880 cross-name vocabulary comparisons, generated tokens and decoded texts agreed, including a common length cutoff in one group. Nineteen of the 20 groups reached a stop within 48 steps. In a separate rerun we raised the cap to 192 for the one unfinished case. All seven names reproduced the original prefix and stopped at step 57 with identical text and vocabulary traces. The equality checks say nothing about the truth of the generated explanation.
+
+We also tested the scoring service with one additional name per CV, using 160 distinct combinations disjoint from the primary and diagnostic panels. We compared its hybrid reports with the archived bytes reconstructed from the scored records. For the standalone head we compared threshold explanations with those rendered from the archived protected scores. All 160 matched on both checks. The standalone explanation describes the cutoff and makes no claim to identify a supporting span.

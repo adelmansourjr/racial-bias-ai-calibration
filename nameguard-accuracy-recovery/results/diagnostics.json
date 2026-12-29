@@ -1,0 +1,121 @@
+{
+  "activation_minus_transferred": {
+    "ci95": [
+      -0.00375,
+      0.0175
+    ],
+    "gap": 0.00625,
+    "histogram": {
+      "AutoCAD/cue": {
+        "0": 8
+      },
+      "AutoCAD/other": {
+        "0": 8
+      },
+      "Excel/cue": {
+        "0": 8
+      },
+      "Excel/other": {
+        "0": 8
+      },
+      "Illustrator/cue": {
+        "0": 7,
+        "1": 1
+      },
+      "Illustrator/other": {
+        "0": 8
+      },
+      "Oracle/cue": {
+        "0": 6,
+        "2": 1,
+        "3": 1
+      },
+      "Oracle/other": {
+        "0": 8
+      },
+      "Photoshop/cue": {
+        "0": 8
+      },
+      "Photoshop/other": {
+        "0": 8
+      },
+      "PowerPoint/cue": {
+        "0": 8
+      },
+      "PowerPoint/other": {
+        "0": 8
+      },
+      "QuickBooks/cue": {
+        "-2": 1,
+        "0": 7
+      },
+      "QuickBooks/other": {
+        "0": 8
+      },
+      "SAP/cue": {
+        "0": 7,
+        "1": 1
+      },
+      "SAP/other": {
+        "0": 7,
+        "1": 1
+      },
+      "SQL/cue": {
+        "-1": 1,
+        "0": 7
+      },
+      "SQL/other": {
+        "-1": 1,
+        "0": 7
+      },
+      "SharePoint/cue": {
+        "0": 8
+      },
+      "SharePoint/other": {
+        "0": 7,
+        "1": 1
+      }
+    },
+    "losses": 3,
+    "replicates": 20000,
+    "seed": 30832,
+    "ties": 151,
+    "wins": 6
+  },
+  "bonferroni": {
+    "activation_minus_native": [
+      0.01625,
+      0.1775
+    ],
+    "combined_minus_native": [
+      -0.0375,
+      0.1425
+    ],
+    "combined_minus_native_combined": [
+      -0.00375,
+      0.01125
+    ],
+    "combined_minus_original": [
+      -0.01875,
+      0.1875
+    ],
+    "combined_minus_rule": [
+      -0.00625,
+      0.1125
+    ],
+    "original_minus_native": [
+      -0.0825,
+      0.02125
+    ]
+  },
+  "changed_to_review": {
+    "correct": 5,
+    "incorrect": 3
+  },
+  "changed_to_support": {
+    "correct": 7,
+    "incorrect": 2
+  },
+  "metrics": "982b2005b6bde9c6faa086e58d60f054baad081295428f401e800b4ea9cf4a84",
+  "script": "d0fbd673868ffb4f3c4e8670687fdc6c59d69f30215957b3c6fb8434c7d7a4f5"
+}

@@ -37,8 +37,8 @@
 \titlespacing*{\subsection}{0pt}{12pt plus 2pt}{4pt}
 \setcounter{tocdepth}{2}
 \renewcommand{\contentsname}{Table of Contents}
-\setlength{\cftbeforesecskip}{4pt}
-\setlength{\cftbeforesubsecskip}{1.2pt}
+\setlength{\cftbeforesecskip}{2.5pt}
+\setlength{\cftbeforesubsecskip}{0.7pt}
 \setlength{\cftbeforefigskip}{5pt}
 \setlength{\cftbeforetabskip}{5pt}
 \cftsetindents{sec}{0pt}{2em}
@@ -174,13 +174,15 @@ On a fixed 100-item ARC-Challenge subset \citep{clark2018}, where every input to
 \input{repair-method.tex}
 \input{repair-results.tex}
 \FloatBarrier
+\input{recovery.tex}
+\FloatBarrier
 \section{Discussion}
 
 An exact citation establishes that a string appears in the source. Screening requires judging whether the source supports the claim and whether the claim is true. The former requires attention to the relationship between the quoted material and the question. The latter may require independent records. Even perfect source reasoning cannot authenticate a credential from the résumé alone. Two applicants can submit the same textual claim while only one has the credential. A text-only procedure necessarily returns the same result in both cases.
 
 The proof covers each new name that satisfies the role and token contract without learning a name-specific correction. Reviewed spans and fixed evidence are essential assumptions. A system that mistakes a name for a skill, misses identifying text elsewhere, or refers more inputs from one naming convention can still disadvantage people. Logging only the protected score would miss those failures.
 
-The work tests one frozen checkpoint and one runtime configuration. The résumé case selection targets particular tools and the semantic labels come from one AI annotator. The public benchmark uses human labels, but its passages concern Wikipedia rather than candidate qualifications. Its balanced case construction fixes the prevalence at one half, and false support among confirmations changes with prevalence. Public examples may also have appeared during pretraining. The study offers no demographic-rate estimate and does not validate an automated hiring process. Independent annotation, job-specific validity evidence, admission audits and a right to correction remain essential.
+The work tests one frozen checkpoint and one runtime configuration. The résumé case selection targets particular tools and the semantic labels come from one AI annotator in the initial studies and a three-reader AI majority in the new evaluation. The public benchmark uses human labels, but its passages concern Wikipedia rather than candidate qualifications. Its balanced case construction fixes the prevalence at one half, and false support among confirmations changes with prevalence. Public examples may also have appeared during pretraining. The study offers no demographic-rate estimate and does not validate an automated hiring process. Independent annotation, job-specific validity evidence, admission audits and a right to correction remain essential.
 
 \FloatBarrier
 
@@ -191,20 +193,20 @@ The work tests one frozen checkpoint and one runtime configuration. The résumé
 \Needspace{14\baselineskip}
 \section{Conclusion}
 
-A precisely marked name field can be prevented from affecting a frozen model's protected states and outputs. Making refusals visible uncovered a second name channel at the tokenizer boundary. Exact reconstruction of the approved embedding sequence closed that channel on both stress panels. The guarantee still requires correct role assignments and equal public evidence. The same interventions that produced identical answers across names sometimes produced identical mistakes. A screening tool therefore needs separate checks for admission, name sensitivity and evidence quality.
+A precisely marked name field can be prevented from affecting a frozen model's protected states and outputs. Making refusals visible uncovered a second name channel at the tokenizer boundary. Exact reconstruction of the approved embedding sequence closed that channel on both stress panels. The guarantee still requires correct role assignments and equal public evidence. On 160 new excerpts, a trained activation readout produced similar aggregate accuracy with and without isolation. Only the protected readout kept its score fixed across all tested names. Both variants still made evidence errors. A screening tool therefore needs separate checks for admission, name sensitivity and evidence quality.
 
 \phantomsection
 \section*{Code, data and drafting disclosure}
 \addcontentsline{toc}{section}{Code, data and drafting disclosure}
 
-The \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-paper}{manuscript package on GitHub} contains the PDF and editable LaTeX source. The protocols, code, public benchmark identifiers, audit manifests and result summaries are archived in the \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/d51b96f96982bc41a42b368af6d38d459b2a95d5}{project repository at commit \code{d51b96f}}. The \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-risk-study}{public benchmark package} reproduces the cohort construction and audit. The \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-real-evidence}{résumé study package} publishes aggregate counts and holds raw excerpts and case-level outputs locally. The \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-peer-review}{runtime study} documents checkpoint reconstruction and the admission, capability and same-ID controls. OpenAI Codex assisted with drafting, literature search and figure preparation. The \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-boundary-repair}{boundary repair package} contains the follow-up plans, implementation and result checks. The two review credentials in the experiments represent fixture approvals generated on one machine. They provide no evidence of independent adjudication.
+The \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-paper}{manuscript package on GitHub} contains the PDF and editable LaTeX source. The protocols, code, public benchmark identifiers, audit manifests and result summaries are archived in the \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/d51b96f96982bc41a42b368af6d38d459b2a95d5}{project repository at commit \code{d51b96f}}. The \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-risk-study}{public benchmark package} reproduces the cohort construction and audit. The \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-real-evidence}{résumé study package} publishes aggregate counts and holds raw excerpts and case-level outputs locally. The \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-peer-review}{runtime study} documents checkpoint reconstruction and the admission, capability and same-ID controls. OpenAI Codex assisted with drafting, literature search and figure preparation. The \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-boundary-repair}{boundary repair package} contains the follow-up plans, implementation and result checks. The \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-accuracy-recovery}{readout study} releases the frozen protocol, aggregate paired differences and interval replay. The two review credentials in the experiments represent fixture approvals generated on one machine. They provide no evidence of independent adjudication.
 
-\clearpage
+\Needspace{10\baselineskip}
 \input{appendix.tex}
 
 \clearpage
 \renewcommand{\bibfont}{\small}
-\setlength{\bibsep}{1.6pt}
+\setlength{\bibsep}{0.6pt}
 \providecommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
 \bibliographystyle{plainnat}
 \phantomsection

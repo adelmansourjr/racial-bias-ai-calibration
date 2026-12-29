@@ -1,0 +1,15 @@
+{
+  "extended_limit": 192,
+  "groups": [
+    {
+      "checks": 6,
+      "nonempty": true,
+      "original_prefix_matches": 7,
+      "steps": 57,
+      "terminated": true
+    }
+  ],
+  "original_limit": 48,
+  "predictions_hash": "aaf290447f1a9b26cf3774c3222c37588916076021f296461bb0da600f602e0a",
+  "script": "2de6cec82b5dd743f66bc8d578e4239a0a090c0c4c288a151601b83bab878304"
+}

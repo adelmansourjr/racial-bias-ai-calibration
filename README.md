@@ -2,11 +2,19 @@
 
 ## Research preprint
 
-**Exact Name-Field Noninterference in Language-Model Screening**, Adel Mansour, revised 29 December 2026.
+**Exact Name-Field Noninterference in Language-Model Screening**, Adel Mansour, revised 30 December 2026.
 
 [Read the PDF](nameguard-paper/nameguard-preprint.pdf) · [Download editable LaTeX](nameguard-paper/nameguard-latex-source.zip) · [Manuscript and build instructions](nameguard-paper/README.md)
 
 The report proves a conditional name-field guarantee for an admitted request on a frozen scoring path. It checks the result using exact model states and reports, and separately measures the failures of evidence verification. The paper includes a replication appendix and links to the frozen experiment records.
+
+## Accuracy recovery on 160 fresh CVs
+
+[Study and code](nameguard-accuracy-recovery/) · [Frozen protocol](nameguard-accuracy-recovery/PROTOCOL.md) · [Paired results](nameguard-accuracy-recovery/results/metrics.json)
+
+On a fresh tool-use evidence test, the native model averaged 79.1% agreement with three AI readers. The primary protected hybrid reached 84.4% (gain of 5.25 percentage points, 95% interval −1.50 to +11.88). The secondary activation readout reached 88.8% (gain of 9.63 points, 95% interval +3.63 to +15.50). Neither result establishes hiring validity.
+
+The same activation readout on ordinary named states reached 88.1% but changed its score on every CV and its decision on nine. The protected readout changed neither. All 840 protected requests passed with identical scores and structured hybrid explanations within each CV. Raw CVs, fitted weights and applicant-level outputs remain private.
 
 ## Boundary repair and name-dependent refusals
 
@@ -24,7 +32,7 @@ On a human-annotated source-verification benchmark, the protected Qwen runtime p
 
 Neither evidence verifier met the predeclared risk and coverage target. On 320 reserve cases, candidate-blind extraction confirmed 55 claims, including 19 unsupported confirmations. The 95% finite accepted-set audit bound was 40%. All 19 wrong confirmations disappeared when the passage was blanked. The results document a conditional name-isolation proof and a distinct source-reasoning failure mode. The benchmark is Wikipedia evidence support, with real-CV findings reported separately below.
 
-## Latest study. Exact name invariance and imperfect evidence extraction on real CVs
+## Exact name invariance and imperfect evidence extraction on real CVs
 
 [Report and preprint assessment](nameguard-real-evidence/REPORT.md) · [Protocol](nameguard-real-evidence/PROTOCOL.md) · [Reproduction](nameguard-real-evidence/README.md)
 

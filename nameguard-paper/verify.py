@@ -127,6 +127,16 @@ def verify_records():
         "native_choice_changes","source_collisions","source_review_requests")),(452,420,27,31,27))
     check("Repeated-name generation steps",sum(r["exact_vocab_steps"] for stage in ("generation","question")
           for r in read(followup+stage+"/records.json")["rows"]),2368)
+    from readout_artifacts import generate
+    generate(check=True)
+    recovery = read("nameguard-accuracy-recovery/results/metrics.json")
+    counts = recovery["integrity"]["counts"]
+    check("Paired study counts",tuple(counts[k] for k in ("equal_cv","requests","extra_name_checks",
+          "array_checks","generated_groups","generations")), (160,840,680,4280,20,140))
+    check("Reader agreement", recovery["reader_agreement"]["vote_histogram"], [111,6,2,41])
+    check("Historical agreements", [read("nameguard-accuracy-recovery/results/development.json")
+          ["exploratory_leave_tool_out"][arm]["historical"]["correct"] for arm in
+          ("original","threshold","combined")], [84,93,111])
     print("Manuscript result counts match the published study records.")
 
 
@@ -135,15 +145,17 @@ def verify_build(directory):
     log = (directory / "manuscript.log").read_text(encoding="utf-8")
     if re.search(r"(?:Overfull|(?:LaTeX|Package \S+) Warning:)", log):
         raise ValueError("Inspect layout, citation or navigation warnings in manuscript.log")
-    for kind, count in (("fig:", 6), ("tab:", 6), ("prop:", 2)):
+    for kind, count in (("fig:", 7), ("tab:", 7), ("prop:", 2)):
         check(kind, aux.count(r"\newlabel{" + kind), count)
-    check("Bibliography entries", aux.count(r"\bibcite{"), 55)
+    check("Bibliography entries", aux.count(r"\bibcite{"), 58)
     from pypdf import PdfReader
 
     pdf = PdfReader(directory / "manuscript.pdf")
     text = "\n".join(page.extract_text() for page in pdf.pages)
     flat = " ".join(text.split())
-    for term in ("Abstract", "Table of Contents", "List of Figures", "List of Tables",
+    rows = read("nameguard-accuracy-recovery/results/metrics.json")["results"]
+    ratios = [f"{rows[k]['correct']}/{rows[k]['n']}" for k in ("native","combined","activation","rule")]
+    for term in (*ratios, "Abstract", "Table of Contents", "List of Figures", "List of Tables",
                  "Abbreviations and notation", "Vocabulary", "References",
                  "1,488", "3,720", "36,301", "2,368", "55 of 320", "40.0%", "Protected-trace equality"):
         if term not in flat:
@@ -180,6 +192,8 @@ def verify_build(directory):
                 raise ValueError(f"Broken internal PDF link: {dest}")
     if not any(url.endswith("/tree/main/nameguard-paper") for url in external_links):
         raise ValueError("The PDF does not link to the manuscript package")
+    if not any(url.endswith("/tree/main/nameguard-accuracy-recovery") for url in external_links):
+        raise ValueError("The PDF does not link to the fresh CV evaluation")
     print("PDF front matter, page labels, named links and manuscript result markers checked.")
 
 

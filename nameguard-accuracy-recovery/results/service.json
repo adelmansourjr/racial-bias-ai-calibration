@@ -1,0 +1,13 @@
+{
+  "checked": 160,
+  "distinct_names": 160,
+  "fixture_approvals": true,
+  "identical_reports": 160,
+  "identical_threshold_reports": 160,
+  "parameters": "c6c622310d66489a5a9de5f438c23063bf784b3031f2e8af64bfd60da0394b40",
+  "predictions_hash": "aaf290447f1a9b26cf3774c3222c37588916076021f296461bb0da600f602e0a",
+  "sources": {
+    "recovery_service.py": "391c420c758ffe76aff65cda67903cccee67d323066f578575968238e66ba168",
+    "service_replay.py": "ae249cd711540f9c1413e24b2f62cd2c438a65274656eea25d43df2d9b09b961"
+  }
+}

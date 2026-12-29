@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering\small
+\caption[Agreement on 160 fresh CV excerpts]{Agreement with majority labels. The three named paths have five responses per CV. Every CV has the same weight. Rates are percentages. Sensitivity and specificity measure recovery of support and review respectively. Balanced accuracy (BA) averages those rates. Standalone activation heads use a cutoff of 0.5.}
+\label{tab:readout}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Scoring path & Correct & Acc. & Sens. & Spec. & BA \\
+\midrule
+Refer every case & 117/160 & 73.1 & 0.0 & 100.0 & 50.0 \\
+Native A/B & 633/800 & 79.1 & 54.4 & 88.2 & 71.3 \\
+Protected A/B & 122/160 & 76.3 & 67.4 & 79.5 & 73.5 \\
+Protected A/B, margin $>0.5$ & 125/160 & 78.1 & 41.9 & 91.5 & 66.7 \\
+Phrase rule & 127/160 & 79.4 & 41.9 & 93.2 & 67.5 \\
+Block 24 & 141/160 & 88.1 & 76.7 & 92.3 & 84.5 \\
+Blocks 12 and 24 on named states & 705/800 & 88.1 & 74.9 & 93.0 & 83.9 \\
+Protected blocks 12 and 24 & 142/160 & 88.8 & 76.7 & 93.2 & 85.0 \\
+Same head and rule on named states & 673/800 & 84.1 & 66.0 & 90.8 & 78.4 \\
+\midrule
+\textbf{Protected head and rule} & \textbf{135/160} & \textbf{84.4} & \textbf{67.4} & \textbf{90.6} & \textbf{79.0} \\
+\bottomrule
+\end{tabular*}
+\end{table}
