@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "distinct_history_pairs": 58,
+    "duplicate_history_pairs": 2,
+    "forced_steps": 5,
+    "homogeneous_row_matches": 150,
+    "permuted_row_matches": 30,
+    "prompt_tokens": 9,
+    "streams": 5,
+    "unique_prompts": 4,
+    "vocabulary_size": 151936
+  },
+  "diagnostic": "3cfc9a3980be23d3a765d253372d03e178ac1e4b906aa22cdd6e6c0bbd027d1a",
+  "passed": true,
+  "plan": "6f8f8103a6da533ba1c777de201d4e263164dd03108966c078d8267bee917012",
+  "verified_parameters": "c6c622310d66489a5a9de5f438c23063bf784b3031f2e8af64bfd60da0394b40"
+}
