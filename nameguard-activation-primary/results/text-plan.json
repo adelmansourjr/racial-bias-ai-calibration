@@ -1,0 +1,9 @@
+{
+  "all_cases": true,
+  "greedy": true,
+  "limit": 192,
+  "primary_plan": "8d68373a4f047247b98ff3683d3ae548d8445097229dacabed8ed2408aad8cbf",
+  "reader_labels": false,
+  "script": "60c67ce71bc0131430d5be58d319c470757fc4459aac79115c91ceaa504179ad",
+  "seed": 715432
+}

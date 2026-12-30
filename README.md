@@ -8,6 +8,14 @@
 
 The report proves a conditional name-field guarantee for an admitted request on a frozen scoring path. It checks the result using exact model states and reports, and separately measures the failures of evidence verification. The paper includes a replication appendix and links to the frozen experiment records.
 
+## Activation-only readout as the primary experiment
+
+[New pilot](nameguard-activation-primary/) · [Reference amendment](nameguard-activation-primary/REVIEW-CHANGE.md) · [Paired findings](nameguard-activation-primary/results/metrics.json)
+
+The existing 88.8% readout was frozen and tested on 40 additional CV excerpts. It agreed with a majority of three AI readers on 35/40 (87.5%), compared with an average of 82.5% for native Qwen. The paired 95% interval for the difference was −7.1 to +17.1 percentage points. The pilot cannot establish superiority. The simpler protected A/B rule tied the new readout. In a post hoc control, removing one period from “Wang.” raised native accuracy to 85.0%. A panel of five full names also reached 85.0%. All 240 additional protected scores and structured reports stayed identical.
+
+Across five names per CV, native decisions changed on 11 CVs. Protected scores, decisions and explanations changed on none. All 200 greedy explanations reached a stop. This checks a reviewed name field with fixed evidence. The pilot used no human labels.
+
 ## Accuracy recovery on 160 fresh CVs
 
 [Study and code](nameguard-accuracy-recovery/) · [Frozen protocol](nameguard-accuracy-recovery/PROTOCOL.md) · [Paired results](nameguard-accuracy-recovery/results/metrics.json)

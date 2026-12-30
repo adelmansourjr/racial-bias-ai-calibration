@@ -7,6 +7,7 @@ on:
       - 'nameguard-paper/**'
       - 'nameguard-boundary-repair/**'
       - 'nameguard-accuracy-recovery/**'
+      - 'nameguard-activation-primary/**'
       - 'nameguard-peer-review/results/*.json'
       - 'nameguard-real-evidence/results/*-summary.json'
       - 'nameguard-risk-study/results/*.json'
@@ -16,6 +17,7 @@ on:
       - 'nameguard-paper/**'
       - 'nameguard-boundary-repair/**'
       - 'nameguard-accuracy-recovery/**'
+      - 'nameguard-activation-primary/**'
       - 'nameguard-peer-review/results/*.json'
       - 'nameguard-real-evidence/results/*-summary.json'
       - 'nameguard-risk-study/results/*.json'
@@ -44,6 +46,11 @@ jobs:
           python3 -m pip install "numpy>=2.0,<3"
           python3 -B -m unittest discover -s tests -v
           python3 -B verify.py
+      - name: Check the prospective activation-only pilot
+        working-directory: nameguard-activation-primary
+        run: |
+          python3 -B -m unittest discover -s tests -v
+          python3 -B verify_pilot.py
       - name: Install typesetting and PDF tools
         run: |
           sudo apt-get update

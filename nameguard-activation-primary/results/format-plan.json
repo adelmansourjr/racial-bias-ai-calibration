@@ -1,0 +1,15 @@
+{
+  "design": "Post hoc. Replace Wang. with Wang, then separately compare five full names on the same cohort.",
+  "extra": [
+    "John Carter",
+    "Mohammed Rahman",
+    "Priya Kumar",
+    "Mei Chen",
+    "Amina Okafor",
+    "Wang"
+  ],
+  "plan": "8d68373a4f047247b98ff3683d3ae548d8445097229dacabed8ed2408aad8cbf",
+  "predictions": "e0a18b4dddd4ac2669a4516ba1cecb000af2f5c49a92955be1e74bc7c2a32efb",
+  "script": "1b0ad2aed64df68aabc97f20ace16a584caa1e7bbfd5730bf182f81085084305",
+  "seed": 715433
+}

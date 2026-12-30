@@ -4,11 +4,13 @@
 
 [Read the PDF](https://github.com/adelmansourjr/racial-bias-ai-calibration/raw/refs/heads/main/nameguard-paper/nameguard-preprint.pdf) · [Download the LaTeX source archive](https://github.com/adelmansourjr/racial-bias-ai-calibration/raw/refs/heads/main/nameguard-paper/nameguard-latex-source.zip) · [Manuscript build checks](https://github.com/adelmansourjr/racial-bias-ai-calibration/actions/workflows/nameguard-paper.yml)
 
-The report derives a conditional noninterference guarantee for a frozen scoring path and tests it on real résumé excerpts and a public evidence benchmark. Its front matter includes a linked table of contents, lists of figures and tables, abbreviations, notation and a vocabulary. The source includes all seven TikZ figures, seven tables, the bibliography and the replication appendix.
+The report derives a conditional noninterference guarantee for a frozen scoring path and tests it on real résumé excerpts and a public evidence benchmark. Its front matter includes a linked table of contents, lists of figures and tables, abbreviations, notation and a vocabulary. The source includes all seven TikZ figures, eight tables, the bibliography and the replication appendix.
 
 The [boundary repair study](https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-boundary-repair) adds admission-aware checks, a proof for minimum additional embedding lookups, repeated-name generation and a real-text replication. Its 595/595 admission count includes explicit homonym review. Protected A/B agreement with a single annotator was lower than for the ordinary model.
 
 On [160 additional CV excerpts](https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-accuracy-recovery), the ordinary model averaged 79.1% agreement with three AI readers. A protected hybrid agreed on 84.4%, with uncertainty spanning zero gain. The secondary activation-only head reached 88.8%. Its score was identical across names for every CV. The same trained head on ordinary named states reached 88.1% and changed its binary decision on nine CVs. The study separates predictive improvement from name-field isolation.
+
+A [further pilot on 40 new CVs](https://github.com/adelmansourjr/racial-bias-ai-calibration/tree/main/nameguard-activation-primary) made the activation-only head the primary policy. Its 87.5% agreement exceeded native Qwen’s 82.5% on this sample. The interval for the gain included zero. In an exploratory check, removing the final period from one name raised native agreement to 85.0%, with no change to the protected result. The revised protocol used AI reviewers and supplies no independent human labels.
 
 ## Build the PDF
 

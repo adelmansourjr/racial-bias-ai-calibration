@@ -137,6 +137,21 @@ def verify_records():
     check("Historical agreements", [read("nameguard-accuracy-recovery/results/development.json")
           ["exploratory_leave_tool_out"][arm]["historical"]["correct"] for arm in
           ("original","threshold","combined")], [84,93,111])
+    pilot = read("nameguard-activation-primary/results/metrics.json")
+    check("Pilot outcomes", tuple(pilot["results"][k]["correct"] for k in
+          ("activation","native","named_head","protected_ab")), (35,165,174,35))
+    check("Reference change", pilot["reference"], "three_blinded_AI_readers")
+    check("Pilot conclusion", pilot["superiority"], False)
+    check("Pilot contrasts", tuple(pilot["primary"][k] for k in
+          ("gap","wins","ties","losses","df")), (.05,11,25,4,4))
+    experiment = "nameguard-activation-primary/results/"
+    control = read(experiment+"format.json")
+    check("Exploratory format controls", (control["punctuation_flips"],
+          control["by_name"]["Wang"]["correct"],control["corrected"]["native"]["correct"],
+          control["full_names"]["native"]["correct"],control["full_names"]["changed"]), (5,33,170,170,3))
+    check("Additional reports", read(experiment+"format-integrity.json")["matches"],240)
+    text = read(experiment+"language.json")["counts"]
+    check("Activation explanations", (text["complete"],text["generated"],text["steps"]),(40,200,3900))
     print("Manuscript result counts match the published study records.")
 
 
@@ -145,7 +160,7 @@ def verify_build(directory):
     log = (directory / "manuscript.log").read_text(encoding="utf-8")
     if re.search(r"(?:Overfull|(?:LaTeX|Package \S+) Warning:)", log):
         raise ValueError("Inspect layout, citation or navigation warnings in manuscript.log")
-    for kind, count in (("fig:", 7), ("tab:", 7), ("prop:", 2)):
+    for kind, count in (("fig:", 7), ("tab:", 8), ("prop:", 2)):
         check(kind, aux.count(r"\newlabel{" + kind), count)
     check("Bibliography entries", aux.count(r"\bibcite{"), 58)
     from pypdf import PdfReader
@@ -155,7 +170,7 @@ def verify_build(directory):
     flat = " ".join(text.split())
     rows = read("nameguard-accuracy-recovery/results/metrics.json")["results"]
     ratios = [f"{rows[k]['correct']}/{rows[k]['n']}" for k in ("native","combined","activation","rule")]
-    for term in (*ratios, "Abstract", "Table of Contents", "List of Figures", "List of Tables",
+    for term in (*ratios, "3,900", "1,360", "35/40", "165/200", "174/200", "Abstract", "Table of Contents", "List of Figures", "List of Tables",
                  "Abbreviations and notation", "Vocabulary", "References",
                  "1,488", "3,720", "36,301", "2,368", "55 of 320", "40.0%", "Protected-trace equality"):
         if term not in flat:

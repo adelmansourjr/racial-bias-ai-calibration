@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "arrays": 1360,
+    "matches": 14,
+    "native": 200,
+    "pairs": 160,
+    "protected": 200
+  },
+  "plan": "8d68373a4f047247b98ff3683d3ae548d8445097229dacabed8ed2408aad8cbf",
+  "predictions": "e0a18b4dddd4ac2669a4516ba1cecb000af2f5c49a92955be1e74bc7c2a32efb",
+  "verified_parameters": "c6c622310d66489a5a9de5f438c23063bf784b3031f2e8af64bfd60da0394b40"
+}
