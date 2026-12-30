@@ -1,0 +1,27 @@
+{
+  "cohort": "f26bfc204d6f00736e7678ad9cb91f5c4297003826fe3c7d2f1e9919a22f2706",
+  "flow": {
+    "history": 669,
+    "included": 825,
+    "no_mention": 938,
+    "no_safe_unique_excerpt": 39,
+    "prefix_overlap": 13,
+    "source": 2484
+  },
+  "near": 81,
+  "packet": "a4ae7d3a832213b80e019d7b0928bcf617eed2212c882c0eed2b47540f714842",
+  "seed": 810226,
+  "source_hash": "816a7cd985a9a41e3ce8d1e83cb7e1beb1e854a89c1cf1fd0d75494faaa0559d",
+  "tools": {
+    "AutoCAD": 26,
+    "Excel": 384,
+    "Illustrator": 22,
+    "Oracle": 43,
+    "Photoshop": 48,
+    "PowerPoint": 128,
+    "QuickBooks": 48,
+    "SAP": 55,
+    "SQL": 37,
+    "SharePoint": 34
+  }
+}
