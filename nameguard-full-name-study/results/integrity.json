@@ -1,0 +1,17 @@
+{
+  "batch_control": true,
+  "counts": {
+    "cases": 825,
+    "completed_groups": 825,
+    "generated": 4125,
+    "generated_pairs": 3300,
+    "native": 4125,
+    "protected": 4125,
+    "score_and_report_pairs": 3300,
+    "trace_arrays": 4500,
+    "vocabulary_pairs": 81820
+  },
+  "plan": "6f8f8103a6da533ba1c777de201d4e263164dd03108966c078d8267bee917012",
+  "predictions": "5f1b2f0df606c8f204ce0367030bfcf653d5447c5279e63f8417d3eedc7ddef5",
+  "verified_parameters": "c6c622310d66489a5a9de5f438c23063bf784b3031f2e8af64bfd60da0394b40"
+}

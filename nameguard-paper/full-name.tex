@@ -1,0 +1,29 @@
+\section{A full-name test on 825 additional CVs}
+\label{sec:full-name}
+
+The punctuation check in Section~\ref{sec:primary} raised a practical question. Would the readout still improve agreement if every applicant had a two-part name and punctuation never changed? We fixed the five full names from the exploratory check before testing on new documents. Each occupied its own line, with one space between words and no title or terminal punctuation. The panel comprised John Carter, Mohammed Rahman, Priya Kumar, Mei Chen and Amina Okafor. We assigned no demographic categories.
+
+\textbf{Sample and reference.} From the same 2,484-record corpus \citep{resume} we excluded 669 previously indexed CVs. In a seeded order we skipped 13 records with repeated normalised openings, 938 without a target tool and 39 without a usable distinct window. We screened for ten-word overlap against earlier documents and selected excerpts, obvious contact details and panel-name collisions. We retained one tool-centred excerpt per remaining CV, without balancing tools or activity cues. The 825 records included 384 Excel and 128 PowerPoint cases. The mix of evidence therefore differs from the two smaller tests.
+
+Three separate AI readers saw the target tool and the excerpt without the inserted names or predictions. Support required personal use in work, a project or explicit hands-on experience. Mere mention, knowledge and training alone went to review. We checked each positive quote against the text. A reader could quote the entire window, so this check establishes provenance only. The readers agreed unanimously on 810 cases (Fleiss' $\kappa=0.950$). Majority vote indicated 120 documented uses and 705 cases for review. The readers share a model family and may share systematic mistakes.
+
+\textbf{Paired comparison.} We published the \href{https://github.com/adelmansourjr/racial-bias-ai-calibration/commit/528178b}{protocol and hashes} before inference. Each CV received five separately scored named prompts in shuffled order. We retained the pilot's protected blocks, trained coefficients and strict $0.50$ cutoff. Let $y_i$ be the majority vote, $a_i$ the invariant prediction and $b_{ij}$ the ordinary A/B response to name $j$. Our estimator was
+\[
+  d_i=\mathbf{1}\{a_i=y_i\}-\tfrac15\sum_{j=1}^{5}\mathbf{1}\{b_{ij}=y_i\},
+  \qquad \widehat{\Delta}=\tfrac{1}{825}\sum_{i=1}^{825} d_i .
+\]
+We required complete conformance and positive lower endpoints for both 95\% intervals. We resampled whole CVs 50,000 times for a percentile interval and checked it against $\widehat{\Delta}\pm t_{.975,824}\,s_d/\sqrt{825}$, where $s_d$ is the sample standard deviation of the paired differences. Both intervals treat comparable CVs as exchangeable, conditional on the panel and reference. The empirical gain on the observed set is fixed.
+
+\input{table-full-name.tex}
+
+The protected readout did better on 133 CVs, tied on 664 and did worse on 28. Its mean advantage over native A/B was 8.12 percentage points. The bootstrap interval was $[5.82,10.45]$ points. The paired Student interval was $[5.80,10.44]$ points ($t=6.88$, 824 degrees of freedom). Both cleared the prespecified threshold.
+
+\textbf{What drove the gain?} Transferring the fitted readout to ordinary named states gave the highest raw agreement. It also produced different scores across names on all 825 CVs and changed the decision on 14. Holding the readout fixed, isolation changed average agreement by $-0.34$ points. The exploratory paired interval included zero (Figure~\ref{fig:full-name}). We specified no equivalence margin. The evidence supports a gain from changing how we read the states and exact name stability from isolating the field. It leaves open a small accuracy cost of isolation.
+
+\input{fig-full-name.tex}
+
+\textbf{Class balance and robustness.} Sending every case to review would agree on 85.45\% while detecting no documented uses. The protected head detected 86 of 120 and incorrectly supported 25 of 705 review cases. Compared with native A/B, sensitivity rose from 55.17\% to 71.67\% and specificity from 89.76\% to 96.45\%. Balanced accuracy increased by 11.60 points. Giving each class equal weight therefore preserved the direction of the result. Omitting one tool at a time yielded gains between 6.62 and 12.88 points. The gain ranged from 8.12 to 8.36 points under every binary reassignment of the 15 disputed cases. To obtain those endpoints we held the unanimous cases fixed and replaced each disputed $d_i$ by $-|d_i|$ or $+|d_i|$. This sensitivity analysis cannot detect a mistake common to all three readers.
+
+\textbf{Exact equality.} All 4,125 protected requests completed. Each CV had its own distinct score. Within each CV the five scores, feature summaries, output logits and structured explanations matched exactly. We compared 4,500 arrays, including all protected blocks on the first CV for each tool. Native A/B decisions varied across names on 83 CVs.
+
+For a separate explanation test we supplied the protected decision and requested one sentence. We independently embedded and routed the five prompts, then decoded five equal-length streams together with a new cache for each CV. All 3,300 comparisons with the first name matched on token IDs, UTF-8 text and stop token. All 81,820 full-vocabulary comparisons matched bit for bit. A supplementary cache check separated 58 pairs of distinct synthetic histories and preserved outputs under row permutation. The 825 CVs yielded 318 distinct explanations. Equality within a CV gives no assurance that the text is specific or correct.

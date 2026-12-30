@@ -8,7 +8,15 @@
 
 The report proves a conditional name-field guarantee for an admitted request on a frozen scoring path. It checks the result using exact model states and reports, and separately measures the failures of evidence verification. The paper includes a replication appendix and links to the frozen experiment records.
 
-## Activation-only readout as the primary experiment
+## Full-name replication on 825 fresh CV excerpts
+
+[Study report](nameguard-full-name-study/) · [Protocol](nameguard-full-name-study/PROTOCOL.md) · [Paired counts](nameguard-full-name-study/results/paired.csv) · [Statistical replay](nameguard-full-name-study/verify_full.py)
+
+The frozen protected readout agreed with a blinded AI majority on **92.85%** of CV excerpts, compared with **84.73%** for native Qwen. The paired gain was **8.12 percentage points** (95% bootstrap interval 5.82 to 10.45). Balanced accuracy rose from 72.46% to 84.06%. The protected model missed 34 documented uses and incorrectly confirmed 25 cases.
+
+All 825 CVs received the same five full names with consistent punctuation. Native decisions varied on 83 CVs. Protected scores, structured reports and generated explanations changed on none. With names visible, the same trained readout reached 93.19% agreement but changed its decision on 14 CVs. The experiment separates the improvement from the readout and the name stability from internal routing. It measures AI-reference agreement on tool-use evidence, with no human hiring labels.
+
+## Earlier activation-only pilot on 40 CVs
 
 [New pilot](nameguard-activation-primary/) · [Reference amendment](nameguard-activation-primary/REVIEW-CHANGE.md) · [Paired findings](nameguard-activation-primary/results/metrics.json)
 

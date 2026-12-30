@@ -1,0 +1,25 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[x=.305cm,y=1cm,font=\footnotesize\sffamily]
+\fill[soft] (-18.2,1.86) rectangle (31.4,2.44);
+\node[anchor=west,text=charcoal] at (-18.1,2.8) {Comparison};
+\node[anchor=east,text=charcoal] at (31.3,2.8) {Gain [95\% interval]};
+\foreach \x in {0,4,8,12,16}{
+  \draw[ink!16] (\x,.37) -- (\x,2.42);
+  \node[below] at (\x,.34) {\(\x\)};
+}
+\draw[ink!70] (0,.37) -- (0,2.42);
+\foreach \y/\ll/\mm/\rr/\clr in {2.15/5.818/8.121/10.448/teal,1.45/6.987/11.598/16.250/charcoal,.75/-.921/-.339/.194/rose}{
+  \draw[\clr,line width=1.1pt] (\ll,\y)--(\rr,\y);
+  \fill[\clr] (\mm,\y) circle (2.1pt);
+}
+\node[anchor=west,text=teal] at (-18.1,2.15) {Overall vs native A/B};
+\node[anchor=west,text=charcoal] at (-18.1,1.45) {Balanced vs native A/B};
+\node[anchor=west,text=rose] at (-18.1,.75) {Overall vs named head};
+\node[anchor=east,text=teal] at (31.3,2.15) {\(8.12\ [5.82,10.45]\)};
+\node[anchor=east,text=charcoal] at (31.3,1.45) {\(11.60\ [6.99,16.25]\)};
+\node[anchor=east,text=rose] at (31.3,.75) {\(-0.34\ [-0.92,0.19]\)};
+\end{tikzpicture}
+\caption[Paired agreement gains on 825 CVs]{Protected readout minus each comparator in percentage points. The first row is the primary test. The second weights both classes equally. The last is an exploratory interval for changing only the route with the trained head held fixed. All three resample CVs.}
+\label{fig:full-name}
+\end{figure}

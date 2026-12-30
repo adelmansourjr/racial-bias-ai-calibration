@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\small
+\centering
+\caption[Five full names on 825 new CVs]{Agreement with the AI majority across the same CVs. Named paths count five responses per CV. Protected paths count the common response once. The final column counts CVs with at least two different decisions.}
+\label{tab:full-name}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Scoring path & Correct & Agreement & Balanced & Changed \\
+\midrule
+Native A/B & 3495/4125 & 84.73\% & 72.46\% & 83 \\
+Protected A/B & 712/825 & 86.30\% & 72.28\% & 0 \\
+Named states with the head & 3844/4125 & 93.19\% & 83.36\% & 14 \\
+\textbf{Protected head} & \textbf{766/825} & \textbf{92.85\%} & \textbf{84.06\%} & \textbf{0} \\
+\bottomrule
+\end{tabular*}
+\end{table}

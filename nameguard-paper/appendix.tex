@@ -36,3 +36,5 @@ Let \(d_i\) be five times the difference between the hybrid's correctness and th
 Each factor accounts for eight draws with replacement. The exponent adds their paired differences. Integer convolution checks the simulated percentiles without sampling noise. It gives the exact empirical resampling distribution, with no claim of exact coverage in a new population.
 
 For a second check let \(D\) contain the eight disputed references. Reversing a binary label reverses the sign of \(d_i\). With \(F=\sum_{i\notin D}d_i\), the smallest and largest possible differences in agreement are \((F\pm\sum_{i\in D}|d_i|)/800\). Each endpoint is attainable by choosing the signs independently. This stress test holds all unanimous labels fixed, including any shared mistakes.
+
+For Section~\ref{sec:full-name} let $m_j$ count CVs with $5d_i=j$ on the unstratified panel. The coefficient of $z^k$ in $825^{-825}(\sum_{j=-5}^{5}m_jz^j)^{825}$ gives the probability of a resampled gain $k/4125$. Integer expansion gave percentile endpoints $240/4125$ and $431/4125$, confirming the simulation. This is an exact calculation of the empirical bootstrap distribution.

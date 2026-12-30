@@ -152,6 +152,18 @@ def verify_records():
     check("Additional reports", read(experiment+"format-integrity.json")["matches"],240)
     text = read(experiment+"language.json")["counts"]
     check("Activation explanations", (text["complete"],text["generated"],text["steps"]),(40,200,3900))
+    folder = "nameguard-full-name-study/results/"
+    study = read(folder+"metrics.json")
+    main = study["primary"]
+    check("Full-name comparison", (main["n"], main["positive"], main["protected"]["correct"],
+          main["native"]["correct"], main["native_flips"], study["controls"]["named_head_flips"],
+          study["controls"]["named_head"]["correct"], study["controls"]["protected_ab"]["correct"],
+          study["joint_success"]), (825,120,766,3495,83,14,3844,712,True))
+    check("Paired intervals", [round(100*v,2) for v in main["bootstrap_ci"]+main["balanced_ci"]
+          +read(folder+"isolation.json")["bootstrap_ci"]], [5.82,10.45,6.99,16.25,-0.92,0.19])
+    audit = read(folder+"integrity.json")["counts"]
+    check("Full-name traces", [audit[k] for k in ("completed_groups","score_and_report_pairs",
+          "trace_arrays","vocabulary_pairs")], [825,3300,4500,81820])
     print("Manuscript result counts match the published study records.")
 
 
@@ -160,7 +172,7 @@ def verify_build(directory):
     log = (directory / "manuscript.log").read_text(encoding="utf-8")
     if re.search(r"(?:Overfull|(?:LaTeX|Package \S+) Warning:)", log):
         raise ValueError("Inspect layout, citation or navigation warnings in manuscript.log")
-    for kind, count in (("fig:", 7), ("tab:", 8), ("prop:", 2)):
+    for kind, count in (("fig:", 8), ("tab:", 9), ("prop:", 2)):
         check(kind, aux.count(r"\newlabel{" + kind), count)
     check("Bibliography entries", aux.count(r"\bibcite{"), 58)
     from pypdf import PdfReader
@@ -170,7 +182,7 @@ def verify_build(directory):
     flat = " ".join(text.split())
     rows = read("nameguard-accuracy-recovery/results/metrics.json")["results"]
     ratios = [f"{rows[k]['correct']}/{rows[k]['n']}" for k in ("native","combined","activation","rule")]
-    for term in (*ratios, "3,900", "1,360", "35/40", "165/200", "174/200", "Abstract", "Table of Contents", "List of Figures", "List of Tables",
+    for term in (*ratios, "766/825", "3495/4125", "3844/4125", "81,820", "92.85%", "84.73%", "3,900", "1,360", "35/40", "165/200", "174/200", "Abstract", "Table of Contents", "List of Figures", "List of Tables",
                  "Abbreviations and notation", "Vocabulary", "References",
                  "1,488", "3,720", "36,301", "2,368", "55 of 320", "40.0%", "Protected-trace equality"):
         if term not in flat:
@@ -209,6 +221,8 @@ def verify_build(directory):
         raise ValueError("The PDF does not link to the manuscript package")
     if not any(url.endswith("/tree/main/nameguard-accuracy-recovery") for url in external_links):
         raise ValueError("The PDF does not link to the fresh CV evaluation")
+    if not any(url.endswith("/tree/main/nameguard-full-name-study") for url in external_links):
+        raise ValueError("The PDF lacks a link to the full-name test")
     print("PDF front matter, page labels, named links and manuscript result markers checked.")
 
 
