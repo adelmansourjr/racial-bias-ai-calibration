@@ -1,0 +1,44 @@
+{
+  "before": "8743c1b4053662b8ebea47fe050cf7aded72989f342ee67ff25f295984a9f4a5",
+  "bootstrap_seed": 38155,
+  "draws": 50000,
+  "files": {
+    "CONFIRMATION.md": "5ed894c4eeeec6af0b13ede7ec35a4a3bafa10f910b7ec2b5b0ed4184464e91c",
+    "confirm.py": "9f6b269d7244710ebac3a1e96772a27229bf1c30b4210c852f71f128a34e6891",
+    "followup.py": "db68e9de711e0aeb8e3e28d2846b6efa8efce53cf856406238895df595c69dc0",
+    "reserve.py": "c3025bc1d83e2e8e7dfd75758f0acbc2ac3cd564f87e33bff4d04d05c6388c31",
+    "results/integrity.json": "f585fcdafda2f4befe63ac165c7c44100ff58af6106fef3a4c0d6fa0b0b48cb6",
+    "results/metrics.json": "d784693a04c328d27230c35a15861222834591451a1fa79a5fb7b777c6aad6e7",
+    "results/plan.json": "f21fa6c14a68c108322b965135ef918da5a27e3c2fe1832e8244df21e8307584",
+    "results/reserve/calibration.json": "c70e5e5e23e158503a28498db8d14a1b01b56c0f8e6c24eb94aa0d6592c57444",
+    "results/reserve/sampling.json": "83d4da9cb82641819bca0c3edf9b7f942f98b9be941234c9edd393cb64ba3176"
+  },
+  "offset": 0.046822273445227595,
+  "order": 531074,
+  "panel": [
+    "John Carter",
+    "Mohammed Rahman",
+    "Priya Kumar",
+    "Mei Chen",
+    "Amina Okafor"
+  ],
+  "parameters": "c6c622310d66489a5a9de5f438c23063bf784b3031f2e8af64bfd60da0394b40",
+  "primary": "adjusted_minus_revised_named",
+  "quota": {
+    "AutoCAD": 60,
+    "Excel": 300,
+    "Illustrator": 60,
+    "Oracle": 80,
+    "Photoshop": 100,
+    "PowerPoint": 70,
+    "QuickBooks": 30,
+    "SAP": 100,
+    "SQL": 140,
+    "SharePoint": 60
+  },
+  "readers": [
+    "1aa57d25b61d36f7044c62c1c9ed54e64eb09a356f30af8f0698d750d25568dd",
+    "9057d0ba52e10b8f9711ce33014420790fc05e85d2e65d1cd0643ca80cd1b9b2",
+    "287233212b0bc1480077d04980167f51ae577fb572d7782c581ce228d31bee67"
+  ]
+}
