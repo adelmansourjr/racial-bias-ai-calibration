@@ -1,0 +1,28 @@
+{
+  "cache_control": {
+    "distinct_history_pairs": 58,
+    "duplicate_history_pairs": 2,
+    "forced_steps": 5,
+    "homogeneous_row_matches": 150,
+    "permuted_row_matches": 30,
+    "prompt_tokens": 9,
+    "streams": 5,
+    "unique_prompts": 4,
+    "vocabulary_size": 151936
+  },
+  "counts": {
+    "array_pairs": 5200,
+    "completed": 1000,
+    "distinct_texts": 460,
+    "generated": 5000,
+    "groups": 1000,
+    "named": 5000,
+    "protected": 5000,
+    "score_pairs": 4000,
+    "text_pairs": 4000,
+    "vocab_pairs": 96124
+  },
+  "parameters": "c6c622310d66489a5a9de5f438c23063bf784b3031f2e8af64bfd60da0394b40",
+  "plan": "f21fa6c14a68c108322b965135ef918da5a27e3c2fe1832e8244df21e8307584",
+  "prediction_hash": "57449478851d80f54475a6485cfff2c258b33b9d9a3137bee33fc35c42985108"
+}

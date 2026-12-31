@@ -1,0 +1,10 @@
+{
+  "after_mse": 0.0002967244072775893,
+  "before_mse": 0.0024890496978572543,
+  "calibration_profiles": 1000,
+  "cutoff": 0.45,
+  "equivalent_threshold": 0.4031777265547724,
+  "offset": 0.046822273445227595,
+  "script": "c3025bc1d83e2e8e7dfd75758f0acbc2ac3cd564f87e33bff4d04d05c6388c31",
+  "source": "57449478851d80f54475a6485cfff2c258b33b9d9a3137bee33fc35c42985108"
+}

@@ -1,0 +1,800 @@
+{
+  "by_name": {
+    "legacy_named": {
+      "Amina Okafor": {
+        "accuracy": 0.666,
+        "balanced_accuracy": 0.6309810079992147,
+        "correct": 666,
+        "false_support": 0.3114754098360656,
+        "fn": 258,
+        "fp": 76,
+        "n": 1000,
+        "precision": 0.6885245901639344,
+        "sensitivity": 0.39436619718309857,
+        "specificity": 0.867595818815331,
+        "tn": 498,
+        "tp": 168
+      },
+      "John Carter": {
+        "accuracy": 0.675,
+        "balanced_accuracy": 0.6533469107326888,
+        "correct": 675,
+        "false_support": 0.3474320241691843,
+        "fn": 210,
+        "fp": 115,
+        "n": 1000,
+        "precision": 0.6525679758308157,
+        "sensitivity": 0.5070422535211268,
+        "specificity": 0.7996515679442509,
+        "tn": 459,
+        "tp": 216
+      },
+      "Mei Chen": {
+        "accuracy": 0.662,
+        "balanced_accuracy": 0.6311282328115031,
+        "correct": 662,
+        "false_support": 0.3382352941176471,
+        "fn": 246,
+        "fp": 92,
+        "n": 1000,
+        "precision": 0.6617647058823529,
+        "sensitivity": 0.4225352112676056,
+        "specificity": 0.8397212543554007,
+        "tn": 482,
+        "tp": 180
+      },
+      "Mohammed Rahman": {
+        "accuracy": 0.676,
+        "balanced_accuracy": 0.6527048469679868,
+        "correct": 676,
+        "false_support": 0.340625,
+        "fn": 215,
+        "fp": 109,
+        "n": 1000,
+        "precision": 0.659375,
+        "sensitivity": 0.4953051643192488,
+        "specificity": 0.8101045296167247,
+        "tn": 465,
+        "tp": 211
+      },
+      "Priya Kumar": {
+        "accuracy": 0.663,
+        "balanced_accuracy": 0.631696684170061,
+        "correct": 663,
+        "false_support": 0.3345724907063197,
+        "fn": 247,
+        "fp": 90,
+        "n": 1000,
+        "precision": 0.6654275092936803,
+        "sensitivity": 0.42018779342723006,
+        "specificity": 0.8432055749128919,
+        "tn": 484,
+        "tp": 179
+      }
+    },
+    "native": {
+      "Amina Okafor": {
+        "accuracy": 0.64,
+        "balanced_accuracy": 0.6301221965941994,
+        "correct": 640,
+        "false_support": 0.42028985507246375,
+        "fn": 186,
+        "fp": 174,
+        "n": 1000,
+        "precision": 0.5797101449275363,
+        "sensitivity": 0.5633802816901409,
+        "specificity": 0.6968641114982579,
+        "tn": 400,
+        "tp": 240
+      },
+      "John Carter": {
+        "accuracy": 0.658,
+        "balanced_accuracy": 0.6336964878703113,
+        "correct": 658,
+        "false_support": 0.3670886075949367,
+        "fn": 226,
+        "fp": 116,
+        "n": 1000,
+        "precision": 0.6329113924050633,
+        "sensitivity": 0.4694835680751174,
+        "specificity": 0.7979094076655052,
+        "tn": 458,
+        "tp": 200
+      },
+      "Mei Chen": {
+        "accuracy": 0.653,
+        "balanced_accuracy": 0.6378146930362664,
+        "correct": 653,
+        "false_support": 0.3952254641909814,
+        "fn": 198,
+        "fp": 149,
+        "n": 1000,
+        "precision": 0.6047745358090185,
+        "sensitivity": 0.5352112676056338,
+        "specificity": 0.740418118466899,
+        "tn": 425,
+        "tp": 228
+      },
+      "Mohammed Rahman": {
+        "accuracy": 0.67,
+        "balanced_accuracy": 0.6617019188300535,
+        "correct": 670,
+        "false_support": 0.38571428571428573,
+        "fn": 168,
+        "fp": 162,
+        "n": 1000,
+        "precision": 0.6142857142857143,
+        "sensitivity": 0.6056338028169014,
+        "specificity": 0.7177700348432056,
+        "tn": 412,
+        "tp": 258
+      },
+      "Priya Kumar": {
+        "accuracy": 0.641,
+        "balanced_accuracy": 0.6197960118434183,
+        "correct": 641,
+        "false_support": 0.40117994100294985,
+        "fn": 223,
+        "fp": 136,
+        "n": 1000,
+        "precision": 0.5988200589970502,
+        "sensitivity": 0.4765258215962441,
+        "specificity": 0.7630662020905923,
+        "tn": 438,
+        "tp": 203
+      }
+    },
+    "revised_named": {
+      "Amina Okafor": {
+        "accuracy": 0.825,
+        "balanced_accuracy": 0.8318242790073775,
+        "correct": 825,
+        "false_support": 0.24748490945674045,
+        "fn": 52,
+        "fp": 123,
+        "n": 1000,
+        "precision": 0.7525150905432596,
+        "sensitivity": 0.8779342723004695,
+        "specificity": 0.7857142857142857,
+        "tn": 451,
+        "tp": 374
+      },
+      "John Carter": {
+        "accuracy": 0.821,
+        "balanced_accuracy": 0.8265241857649965,
+        "correct": 821,
+        "false_support": 0.2474437627811861,
+        "fn": 58,
+        "fp": 121,
+        "n": 1000,
+        "precision": 0.7525562372188139,
+        "sensitivity": 0.863849765258216,
+        "specificity": 0.789198606271777,
+        "tn": 453,
+        "tp": 368
+      },
+      "Mei Chen": {
+        "accuracy": 0.828,
+        "balanced_accuracy": 0.8329243755214212,
+        "correct": 828,
+        "false_support": 0.23760330578512398,
+        "fn": 57,
+        "fp": 115,
+        "n": 1000,
+        "precision": 0.762396694214876,
+        "sensitivity": 0.8661971830985915,
+        "specificity": 0.7996515679442509,
+        "tn": 459,
+        "tp": 369
+      },
+      "Mohammed Rahman": {
+        "accuracy": 0.823,
+        "balanced_accuracy": 0.830384747509447,
+        "correct": 823,
+        "false_support": 0.25149700598802394,
+        "fn": 51,
+        "fp": 126,
+        "n": 1000,
+        "precision": 0.7485029940119761,
+        "sensitivity": 0.8802816901408451,
+        "specificity": 0.7804878048780488,
+        "tn": 448,
+        "tp": 375
+      },
+      "Priya Kumar": {
+        "accuracy": 0.825,
+        "balanced_accuracy": 0.8303111351033028,
+        "correct": 825,
+        "false_support": 0.24229979466119098,
+        "fn": 57,
+        "fp": 118,
+        "n": 1000,
+        "precision": 0.757700205338809,
+        "sensitivity": 0.8661971830985915,
+        "specificity": 0.794425087108014,
+        "tn": 456,
+        "tp": 369
+      }
+    }
+  },
+  "comparisons": {
+    "legacy": {
+      "balanced95": [
+        -7.354045980123092e-05,
+        0.018196754577389822
+      ],
+      "balanced_gain": 0.008946361093389643,
+      "bootstrap95": [
+        -0.0052,
+        0.0126
+      ],
+      "by_tool": {
+        "AutoCAD": {
+          "flips": 6,
+          "gain": 0.03,
+          "n": 60
+        },
+        "Excel": {
+          "flips": 29,
+          "gain": 0.006666666666666667,
+          "n": 300
+        },
+        "Illustrator": {
+          "flips": 0,
+          "gain": 0.0,
+          "n": 60
+        },
+        "Oracle": {
+          "flips": 7,
+          "gain": 0.0075,
+          "n": 80
+        },
+        "Photoshop": {
+          "flips": 10,
+          "gain": 0.01,
+          "n": 100
+        },
+        "PowerPoint": {
+          "flips": 2,
+          "gain": 0.002857142857142857,
+          "n": 70
+        },
+        "QuickBooks": {
+          "flips": 2,
+          "gain": -0.013333333333333334,
+          "n": 30
+        },
+        "SAP": {
+          "flips": 7,
+          "gain": 0.004,
+          "n": 100
+        },
+        "SQL": {
+          "flips": 18,
+          "gain": -0.02142857142857143,
+          "n": 140
+        },
+        "SharePoint": {
+          "flips": 7,
+          "gain": 0.016666666666666666,
+          "n": 60
+        }
+      },
+      "comparator": {
+        "accuracy": 0.6684,
+        "balanced_accuracy": 0.6399715365362909,
+        "correct": 3342,
+        "fn": 1176,
+        "fp": 482,
+        "n": 5000,
+        "precision": 0.6643454038997214,
+        "sensitivity": 0.447887323943662,
+        "specificity": 0.8320557491289199,
+        "tn": 2388,
+        "tp": 954
+      },
+      "df": 29,
+      "gain": 0.0036,
+      "losses": 43,
+      "named_flips": 88,
+      "positive_intervals": false,
+      "protected": {
+        "accuracy": 0.672,
+        "balanced_accuracy": 0.6489178976296806,
+        "correct": 672,
+        "fn": 216,
+        "fp": 112,
+        "n": 1000,
+        "precision": 0.6521739130434783,
+        "sensitivity": 0.49295774647887325,
+        "specificity": 0.8048780487804879,
+        "tn": 462,
+        "tp": 210
+      },
+      "standard_error": 0.004598070152324926,
+      "t95": [
+        -0.005804109372140573,
+        0.013004109372140572
+      ],
+      "ties": 911,
+      "wins": 46,
+      "within_historical_gap": false
+    },
+    "primary": {
+      "balanced95": [
+        0.1445568547153294,
+        0.20739157051990137
+      ],
+      "balanced_gain": 0.17607106050939791,
+      "bootstrap95": [
+        0.1174,
+        0.1814
+      ],
+      "by_tool": {
+        "AutoCAD": {
+          "flips": 6,
+          "gain": 0.19666666666666666,
+          "n": 60
+        },
+        "Excel": {
+          "flips": 29,
+          "gain": 0.16333333333333333,
+          "n": 300
+        },
+        "Illustrator": {
+          "flips": 0,
+          "gain": 0.06666666666666667,
+          "n": 60
+        },
+        "Oracle": {
+          "flips": 7,
+          "gain": 0.0825,
+          "n": 80
+        },
+        "Photoshop": {
+          "flips": 10,
+          "gain": 0.18,
+          "n": 100
+        },
+        "PowerPoint": {
+          "flips": 2,
+          "gain": 0.16,
+          "n": 70
+        },
+        "QuickBooks": {
+          "flips": 2,
+          "gain": 0.18666666666666668,
+          "n": 30
+        },
+        "SAP": {
+          "flips": 7,
+          "gain": 0.264,
+          "n": 100
+        },
+        "SQL": {
+          "flips": 18,
+          "gain": 0.11428571428571428,
+          "n": 140
+        },
+        "SharePoint": {
+          "flips": 7,
+          "gain": 0.016666666666666666,
+          "n": 60
+        }
+      },
+      "comparator": {
+        "accuracy": 0.6684,
+        "balanced_accuracy": 0.6399715365362909,
+        "correct": 3342,
+        "fn": 1176,
+        "fp": 482,
+        "n": 5000,
+        "precision": 0.6643454038997214,
+        "sensitivity": 0.447887323943662,
+        "specificity": 0.8320557491289199,
+        "tn": 2388,
+        "tp": 954
+      },
+      "df": 29,
+      "gain": 0.1496,
+      "losses": 91,
+      "named_flips": 88,
+      "positive_intervals": true,
+      "protected": {
+        "accuracy": 0.818,
+        "balanced_accuracy": 0.8160425970456888,
+        "correct": 818,
+        "fn": 84,
+        "fp": 98,
+        "n": 1000,
+        "precision": 0.7772727272727272,
+        "sensitivity": 0.8028169014084507,
+        "specificity": 0.8292682926829268,
+        "tn": 476,
+        "tp": 342
+      },
+      "standard_error": 0.01647040008986566,
+      "t95": [
+        0.11591424951842164,
+        0.18328575048157839
+      ],
+      "ties": 646,
+      "wins": 263,
+      "within_historical_gap": false
+    },
+    "same_head": {
+      "balanced95": [
+        -0.027890297994601073,
+        -0.0011903720352119907
+      ],
+      "balanced_gain": -0.014351147535620168,
+      "bootstrap95": [
+        -0.0198,
+        0.0068
+      ],
+      "by_tool": {
+        "AutoCAD": {
+          "flips": 1,
+          "gain": -0.013333333333333334,
+          "n": 60
+        },
+        "Excel": {
+          "flips": 9,
+          "gain": -0.013333333333333334,
+          "n": 300
+        },
+        "Illustrator": {
+          "flips": 3,
+          "gain": -0.05333333333333334,
+          "n": 60
+        },
+        "Oracle": {
+          "flips": 4,
+          "gain": 0.02,
+          "n": 80
+        },
+        "Photoshop": {
+          "flips": 2,
+          "gain": -0.012,
+          "n": 100
+        },
+        "PowerPoint": {
+          "flips": 2,
+          "gain": 0.002857142857142857,
+          "n": 70
+        },
+        "QuickBooks": {
+          "flips": 0,
+          "gain": 0.0,
+          "n": 30
+        },
+        "SAP": {
+          "flips": 3,
+          "gain": 0.006,
+          "n": 100
+        },
+        "SQL": {
+          "flips": 6,
+          "gain": -0.008571428571428572,
+          "n": 140
+        },
+        "SharePoint": {
+          "flips": 2,
+          "gain": 0.02666666666666667,
+          "n": 60
+        }
+      },
+      "comparator": {
+        "accuracy": 0.8244,
+        "balanced_accuracy": 0.830393744581309,
+        "correct": 4122,
+        "fn": 275,
+        "fp": 603,
+        "n": 5000,
+        "precision": 0.7546786004882018,
+        "sensitivity": 0.8708920187793427,
+        "specificity": 0.7898954703832752,
+        "tn": 2267,
+        "tp": 1855
+      },
+      "df": 29,
+      "gain": -0.0064,
+      "losses": 35,
+      "named_flips": 32,
+      "positive_intervals": false,
+      "protected": {
+        "accuracy": 0.818,
+        "balanced_accuracy": 0.8160425970456888,
+        "correct": 818,
+        "fn": 84,
+        "fp": 98,
+        "n": 1000,
+        "precision": 0.7772727272727272,
+        "sensitivity": 0.8028169014084507,
+        "specificity": 0.8292682926829268,
+        "tn": 476,
+        "tp": 342
+      },
+      "standard_error": 0.006760674569720354,
+      "t95": [
+        -0.020227132030804826,
+        0.007427132030804824
+      ],
+      "ties": 935,
+      "wins": 30,
+      "within_historical_gap": false
+    },
+    "vs_old_protected": {
+      "balanced95": [
+        0.1344068324540519,
+        0.20009951278968505
+      ],
+      "balanced_gain": 0.16712469941600827,
+      "bootstrap95": [
+        0.113,
+        0.179
+      ],
+      "by_tool": {
+        "AutoCAD": {
+          "flips": 0,
+          "gain": 0.16666666666666666,
+          "n": 60
+        },
+        "Excel": {
+          "flips": 0,
+          "gain": 0.15666666666666668,
+          "n": 300
+        },
+        "Illustrator": {
+          "flips": 0,
+          "gain": 0.06666666666666667,
+          "n": 60
+        },
+        "Oracle": {
+          "flips": 0,
+          "gain": 0.075,
+          "n": 80
+        },
+        "Photoshop": {
+          "flips": 0,
+          "gain": 0.17,
+          "n": 100
+        },
+        "PowerPoint": {
+          "flips": 0,
+          "gain": 0.15714285714285714,
+          "n": 70
+        },
+        "QuickBooks": {
+          "flips": 0,
+          "gain": 0.2,
+          "n": 30
+        },
+        "SAP": {
+          "flips": 0,
+          "gain": 0.26,
+          "n": 100
+        },
+        "SQL": {
+          "flips": 0,
+          "gain": 0.1357142857142857,
+          "n": 140
+        },
+        "SharePoint": {
+          "flips": 0,
+          "gain": 0.0,
+          "n": 60
+        }
+      },
+      "comparator": {
+        "accuracy": 0.672,
+        "balanced_accuracy": 0.6489178976296806,
+        "correct": 3360,
+        "fn": 1080,
+        "fp": 560,
+        "n": 5000,
+        "precision": 0.6521739130434783,
+        "sensitivity": 0.49295774647887325,
+        "specificity": 0.8048780487804879,
+        "tn": 2310,
+        "tp": 1050
+      },
+      "df": 29,
+      "gain": 0.146,
+      "losses": 78,
+      "named_flips": 0,
+      "positive_intervals": true,
+      "protected": {
+        "accuracy": 0.818,
+        "balanced_accuracy": 0.8160425970456888,
+        "correct": 818,
+        "fn": 84,
+        "fp": 98,
+        "n": 1000,
+        "precision": 0.7772727272727272,
+        "sensitivity": 0.8028169014084507,
+        "specificity": 0.8292682926829268,
+        "tn": 476,
+        "tp": 342
+      },
+      "standard_error": 0.016735610450127978,
+      "t95": [
+        0.11177183342821242,
+        0.18022816657178756
+      ],
+      "ties": 698,
+      "wins": 224,
+      "within_historical_gap": false
+    }
+  },
+  "conformance": true,
+  "excel": {
+    "legacy_named": {
+      "excel": 0.16333333333333333,
+      "other": 0.1437142857142857
+    },
+    "revised_named": {
+      "excel": -0.013333333333333332,
+      "other": -0.003428571428571429
+    }
+  },
+  "integrity": "f585fcdafda2f4befe63ac165c7c44100ff58af6106fef3a4c0d6fa0b0b48cb6",
+  "joint_success": true,
+  "methods": {
+    "legacy_named": {
+      "accuracy": 0.6684,
+      "balanced_accuracy": 0.6399715365362909,
+      "correct": 3342,
+      "false_support": 0.33565459610027853,
+      "fn": 1176,
+      "fp": 482,
+      "n": 5000,
+      "precision": 0.6643454038997214,
+      "sensitivity": 0.447887323943662,
+      "specificity": 0.8320557491289199,
+      "tn": 2388,
+      "tp": 954
+    },
+    "legacy_protected": {
+      "accuracy": 0.672,
+      "balanced_accuracy": 0.6489178976296806,
+      "correct": 672,
+      "false_support": 0.34782608695652173,
+      "fn": 216,
+      "fp": 112,
+      "n": 1000,
+      "precision": 0.6521739130434783,
+      "sensitivity": 0.49295774647887325,
+      "specificity": 0.8048780487804879,
+      "tn": 462,
+      "tp": 210
+    },
+    "native": {
+      "accuracy": 0.6524,
+      "balanced_accuracy": 0.6366262616348497,
+      "correct": 3262,
+      "false_support": 0.394962486602358,
+      "fn": 1001,
+      "fp": 737,
+      "n": 5000,
+      "precision": 0.605037513397642,
+      "sensitivity": 0.5300469483568075,
+      "specificity": 0.743205574912892,
+      "tn": 2133,
+      "tp": 1129
+    },
+    "offset_only": {
+      "accuracy": 0.667,
+      "balanced_accuracy": 0.638509921316517,
+      "correct": 667,
+      "false_support": 0.33797909407665505,
+      "fn": 236,
+      "fp": 97,
+      "n": 1000,
+      "precision": 0.662020905923345,
+      "sensitivity": 0.4460093896713615,
+      "specificity": 0.8310104529616724,
+      "tn": 477,
+      "tp": 190
+    },
+    "protected_ab": {
+      "accuracy": 0.655,
+      "balanced_accuracy": 0.6322937625754527,
+      "correct": 655,
+      "false_support": 0.3761467889908257,
+      "fn": 222,
+      "fp": 123,
+      "n": 1000,
+      "precision": 0.6238532110091743,
+      "sensitivity": 0.4788732394366197,
+      "specificity": 0.7857142857142857,
+      "tn": 451,
+      "tp": 204
+    },
+    "review_all": {
+      "accuracy": 0.574,
+      "balanced_accuracy": 0.5,
+      "correct": 574,
+      "false_support": null,
+      "fn": 426,
+      "fp": 0,
+      "n": 1000,
+      "precision": null,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "tn": 574,
+      "tp": 0
+    },
+    "revised_named": {
+      "accuracy": 0.8244,
+      "balanced_accuracy": 0.830393744581309,
+      "correct": 4122,
+      "false_support": 0.2453213995117982,
+      "fn": 275,
+      "fp": 603,
+      "n": 5000,
+      "precision": 0.7546786004882018,
+      "sensitivity": 0.8708920187793427,
+      "specificity": 0.7898954703832752,
+      "tn": 2267,
+      "tp": 1855
+    },
+    "revised_protected": {
+      "accuracy": 0.818,
+      "balanced_accuracy": 0.8160425970456888,
+      "correct": 818,
+      "false_support": 0.22272727272727272,
+      "fn": 84,
+      "fp": 98,
+      "n": 1000,
+      "precision": 0.7772727272727272,
+      "sensitivity": 0.8028169014084507,
+      "specificity": 0.8292682926829268,
+      "tn": 476,
+      "tp": 342
+    }
+  },
+  "plan": "f21fa6c14a68c108322b965135ef918da5a27e3c2fe1832e8244df21e8307584",
+  "readers": {
+    "adverse_range": [
+      0.1376,
+      0.1688
+    ],
+    "disputed": 37,
+    "fleiss_kappa": 0.9496318816576103,
+    "per_reader_gains": [
+      0.1591999999999999,
+      0.14239999999999997,
+      0.15439999999999998
+    ],
+    "vote_hist": [
+      552,
+      22,
+      15,
+      411
+    ]
+  },
+  "scores": {
+    "legacy_named": {
+      "changes": 1000,
+      "decision_changes": 88,
+      "mean_abs_difference": 0.027401332301927993,
+      "protected_distinct": 1000,
+      "shift": 0.02222183763935509
+    },
+    "native": {
+      "changes": 1000,
+      "decision_changes": 188,
+      "mean_abs_difference": 0.40719580726623533,
+      "protected_distinct": 1000,
+      "shift": -0.27609838371276857
+    },
+    "revised_named": {
+      "changes": 1000,
+      "decision_changes": 32,
+      "mean_abs_difference": 0.04692550489853858,
+      "protected_distinct": 1000,
+      "shift": -0.04682227344522759
+    }
+  }
+}

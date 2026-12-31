@@ -1,0 +1,18 @@
+{
+  "cohort": "3e304c5ed131ff17e841b62a60bc6eb4f5a6fb3558b8bd4d32f040bd1bcbf93e",
+  "n": 1000,
+  "packet": "986d805ecd04d49c1c9a45fc05b876701b49eb546c63885577d89dcc9dcb7796",
+  "quota": {
+    "AutoCAD": 60,
+    "Excel": 300,
+    "Illustrator": 60,
+    "Oracle": 80,
+    "Photoshop": 100,
+    "PowerPoint": 70,
+    "QuickBooks": 30,
+    "SAP": 100,
+    "SQL": 140,
+    "SharePoint": 60
+  },
+  "seed": 531073
+}
