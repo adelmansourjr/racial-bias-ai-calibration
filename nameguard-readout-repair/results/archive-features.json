@@ -1,0 +1,9 @@
+{
+  "hash": "6cf213d5c6287e74de930f367167495e424dd1108dbe43ddb130f155f406b1ac",
+  "n": 825,
+  "parameters": "c6c622310d66489a5a9de5f438c23063bf784b3031f2e8af64bfd60da0394b40",
+  "sources": {
+    "extract.py": "818a2858c763bcae49cb13eda81458ee10d7e772924c039e04cd8c2f9350fc49",
+    "shared.py": "ed73709fb378979b3ebb17ac3b8979dfc27cc7d3183517f4a281d929eef5fa65"
+  }
+}

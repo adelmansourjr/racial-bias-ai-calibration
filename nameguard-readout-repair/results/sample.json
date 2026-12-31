@@ -1,0 +1,25 @@
+{
+  "candidates": 40123,
+  "dev": "e6d9703c630f5bb12264b86c3ab5392feae50831dd1faa2c19b2e0c0b18f9f81",
+  "dev_packet": "2f4749e241b8e7232af8705cf9e90d3622fd2153472e5593d8a374ae7d3bb2d5",
+  "prior": "816a7cd985a9a41e3ce8d1e83cb7e1beb1e854a89c1cf1fd0d75494faaa0559d",
+  "profiles": "a7b1378e0b231507c377659bf2c80fa4ba60c4e31e1107b13425d103879ecc3b",
+  "quota": {
+    "AutoCAD": 60,
+    "Excel": 300,
+    "Illustrator": 60,
+    "Oracle": 80,
+    "Photoshop": 100,
+    "PowerPoint": 70,
+    "QuickBooks": 30,
+    "SAP": 100,
+    "SQL": 140,
+    "SharePoint": 60
+  },
+  "seed": 38151,
+  "selection": "0d460a136362ded289469805fcd1af049e74d8b25ae3b0a0fa75aa9546a03d22",
+  "test": "f2f0527747305be7cd9ec2be4aad015c51d5244e347bda5b24e091f417d9d7c3",
+  "test_packet": "03023200226dd673e556c7df05020939cf1efaa87376df46bd4d034c496ad3c2",
+  "universe": 210250,
+  "url": "https://huggingface.co/datasets/lang-uk/recruitment-dataset-candidate-profiles-english"
+}

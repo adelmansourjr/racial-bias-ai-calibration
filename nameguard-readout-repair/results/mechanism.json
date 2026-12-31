@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    12,
+    24
+  ],
+  "correct": [
+    44,
+    46,
+    30
+  ],
+  "mean_abs_direct": 0.003551817362019108,
+  "mean_abs_residual": 0.030779731300473158,
+  "mean_direct": [
+    0.003729721166954738,
+    -0.0003033781193681964
+  ],
+  "mean_residual": [
+    0.01413009516822741,
+    0.014029645775678879
+  ],
+  "mean_scores": [
+    0.4962391824374758,
+    0.49966552548506254,
+    0.5278252664289685
+  ],
+  "n": 16,
+  "paths": [
+    "named",
+    "drop_name_rows_at_pool_only",
+    "routed"
+  ],
+  "source": "d7ddf2fb2a925da3e67abc45cc3abb354ce15aa75f155ed332ff627c42505f80",
+  "variants": 80
+}

@@ -1,0 +1,58 @@
+{
+  "adapter": "123f004b6ede9d7b1a53e2f9ba85918cda3f50d61b552a12fa29595fa2086275",
+  "baseline": "5106f133b6ba7d63d9ff573889ffe88aa3ae8289a94081775f5a0071f88b5480",
+  "bootstrap_seed": 38155,
+  "draws": 50000,
+  "files": {
+    "nameguard-accuracy-recovery/stats.py": "a5cc21635b1dfb08a66e1bb25b4c84ed7ed6040c352892cb42cd4c070d6af932",
+    "nameguard-full-name-study/check_decode.py": "3cfc9a3980be23d3a765d253372d03e178ac1e4b906aa22cdd6e6c0bbd027d1a",
+    "nameguard-full-name-study/results/integrity.json": "75a9bd10e8171ff7892b1e8b0026061a5ea33d2de2bf9694ad9766d7cb76cda3",
+    "nameguard-full-name-study/results/plan.json": "6f8f8103a6da533ba1c777de201d4e263164dd03108966c078d8267bee917012",
+    "nameguard-readout-repair/PROTOCOL.md": "a906e5d399ed8273ff2266496a0f2cafbce96d99cacfd6ada78bb01ecf37e616",
+    "nameguard-readout-repair/diagnose.py": "4737234fb59f2460540ece91a264a694462c2f53815358621eba95c1d8ee49ac",
+    "nameguard-readout-repair/extract.py": "818a2858c763bcae49cb13eda81458ee10d7e772924c039e04cd8c2f9350fc49",
+    "nameguard-readout-repair/fit.py": "202a01e5c88c28f34f70c8ae63e74542b33908c815f4fed0eafee003921291e0",
+    "nameguard-readout-repair/inference.py": "bd8f39643baa39fda043e69c4aa0090790085d0c5cd1f7a876c792478cbb92a3",
+    "nameguard-readout-repair/readers.py": "9efb83994f9a64462526786d63777b44c9d88c47467cf323863710b7a74250c6",
+    "nameguard-readout-repair/report.py": "75ffaba714db40202ead6cd660d17f5329d9ed9e7e82d2efed70a237a8672e74",
+    "nameguard-readout-repair/results/archive-features.json": "a0b351df061830d15eb1464a83b784bc3217ffeffafd62e71138d392aaf29bad",
+    "nameguard-readout-repair/results/dev-features.json": "94cf6786d9c273dc01fdcfc67e89cfcdc347444a014126c42a76ba8335d069fd",
+    "nameguard-readout-repair/results/diagnosis.json": "8641e0dd1fb167537a7b00698c80a4a0c55a549aa2fe61d9b5de377032e6a9a2",
+    "nameguard-readout-repair/results/fit.json": "7b69c028bfbafb8193215b435369d5f476d7ccde17848ef1f04f255047a5809e",
+    "nameguard-readout-repair/results/sample.json": "c4aa83d710b0c7799dcb1da122991007fd4b28241f2891a76c0921b0fb574f6d",
+    "nameguard-readout-repair/selection.py": "0d460a136362ded289469805fcd1af049e74d8b25ae3b0a0fa75aa9546a03d22",
+    "nameguard-readout-repair/shared.py": "ed73709fb378979b3ebb17ac3b8979dfc27cc7d3183517f4a281d929eef5fa65",
+    "nameguard-readout-repair/trial.py": "667e69a2e8eb06b3d43cc4cf7aa2c04ca6e02a755cbcb0a918bf5e1ad2817fc3"
+  },
+  "n": 1000,
+  "order_seed": 38152,
+  "panel": [
+    "John Carter",
+    "Mohammed Rahman",
+    "Priya Kumar",
+    "Mei Chen",
+    "Amina Okafor"
+  ],
+  "parameters": "c6c622310d66489a5a9de5f438c23063bf784b3031f2e8af64bfd60da0394b40",
+  "primary": "revised_protected_minus_legacy_named",
+  "quota": {
+    "AutoCAD": 60,
+    "Excel": 300,
+    "Illustrator": 60,
+    "Oracle": 80,
+    "Photoshop": 100,
+    "PowerPoint": 70,
+    "QuickBooks": 30,
+    "SAP": 100,
+    "SQL": 140,
+    "SharePoint": 60
+  },
+  "reference": "AI_majority",
+  "test_hash": "f2f0527747305be7cd9ec2be4aad015c51d5244e347bda5b24e091f417d9d7c3",
+  "versions": {
+    "mlx": "0.32.3",
+    "mlx-lm": "0.31.3",
+    "numpy": "2.5.3",
+    "transformers": "5.18.0"
+  }
+}
